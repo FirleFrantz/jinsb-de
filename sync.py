@@ -147,6 +147,63 @@ def required_strings(packages):
         if isinstance(p.get("section"),str) and p["section"] not in SECTIONS: strings.append(p["section"])
         for _,_,s in iter_pref_strings(p.get("prefs",[])): strings.append(s)
     return list(dict.fromkeys(x for x in strings if x.strip()))
+# ---- Handgeschriebene deutsche Texte (uebersetzungen.json) ----
+# pakete:  Name und Beschreibung je Paket-ID
+# texte:   Originaltext -> deutscher Text, gilt vor der maschinellen Uebersetzung
+# auswahl: Auswahloptionen je Paket-ID, "*" gilt fuer alle eingebetteten Pakete
+# skript:  einzelne Textstellen im Skript, [alt, neu]; nur wenn sie genau einmal vorkommen
+MANUAL = read_json(ROOT / "uebersetzungen.json", {}) or {}
+
+def choice_maps(package, manual):
+    """Je Auswahlfeld {Original: Deutsch}. Ein Feld mit mehrdeutigen Texten bleibt im Original."""
+    words = {**manual.get("auswahl", {}).get("*", {}), **manual.get("auswahl", {}).get(package["id"], {})}
+    maps = {}
+    for row in package.get("prefs", []):
+        options = row.get("options") if isinstance(row, dict) else None
+        if row.get("kind") != "choice" or not row.get("key") or not isinstance(options, list):
+            continue
+        if not all(isinstance(o, str) for o in options):
+            continue
+        german = [words.get(o, o) for o in options]
+        if german == options:
+            continue
+        if len(set(german)) != len(options) or any(g != o and g in options for g, o in zip(german, options)):
+            print(f"Auswahl bleibt im Original: {package['id']} / {row['key']}")
+            continue
+        maps[row["key"]] = {o: g for o, g in zip(options, german) if o != g}
+    return maps
+
+def localize_choices(package, manual):
+    """Uebersetzt Auswahltexte. Das Skript bekommt ueber pref() weiterhin die Originalwerte."""
+    script = package.get("script")
+    if not isinstance(script, str) or re.search(r"\bsetPref\s*\(", script):
+        return
+    maps = choice_maps(package, manual)
+    if not maps:
+        return
+    for row in package["prefs"]:
+        words = maps.get(row.get("key")) if isinstance(row, dict) else None
+        if words:
+            row["options"] = [words.get(o, o) for o in row["options"]]
+            if row.get("default") in words:
+                row["default"] = words[row["default"]]
+    back = json.dumps({k: {g: o for o, g in w.items()} for k, w in maps.items()}, ensure_ascii=False)
+    package["script"] = ("// Deutsche Auswahltexte zurueck auf die Originalwerte; alte Werte bleiben gueltig.\n"
+        "try{var __deO=pref,__deM=" + back + ";pref=function(k){var v=__deO(k),m=__deM[k];"
+        "return m&&Object.prototype.hasOwnProperty.call(m,v)?m[v]:v;};}catch(e){}\n" + script)
+
+def apply_manual(result, manual=None):
+    manual = MANUAL if manual is None else manual
+    for p in result["packages"]:
+        own = manual.get("pakete", {}).get(p["id"], {})
+        if own.get("name"): p["name"] = own["name"]
+        if own.get("beschreibung"): p["description"] = own["beschreibung"]
+        for old, new in manual.get("skript", {}).get(p["id"], []):
+            if isinstance(p.get("script"), str) and p["script"].count(old) == 1:
+                p["script"] = p["script"].replace(old, new)
+        localize_choices(p, manual)
+    return result
+
 class Translator:
     def __init__(self,cache):
         self.cache=cache
@@ -154,9 +211,10 @@ class Translator:
     def key(s): return hashlib.sha256(("m2m100-de-v1\0"+s).encode()).hexdigest()
     def __call__(self,s):
         if not s.strip(): return s
+        if s in MANUAL.get("texte", {}): return MANUAL["texte"][s]
         return self.cache[self.key(s)]
     def fill(self,texts):
-        todo=[s for s in texts if self.key(s) not in self.cache]
+        todo=[s for s in texts if s not in MANUAL.get("texte",{}) and self.key(s) not in self.cache]
         if not todo: print("No new translations."); return
         from langdetect import detect, DetectorFactory
         import torch
@@ -234,6 +292,7 @@ def main():
     tr=Translator(cache)
     tr.fill(required_strings(packages))
     result=build(source,tr,len(old.get("packages",[])),args.allow_drop)
+    apply_manual(result)
     write_json(cache_path,cache)
     write_json(out,result)
     print(f"Generated {len(packages)} entries; {len(cache)} cached translations.")
