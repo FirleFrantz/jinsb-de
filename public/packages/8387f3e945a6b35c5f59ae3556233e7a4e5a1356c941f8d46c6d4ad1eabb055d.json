@@ -1,0 +1,21 @@
+{
+  "id": "com.jbjfnb666.lower",
+  "name": "Lower – Normale Etiketten",
+  "version": "1.0-zh1",
+  "author": "jbjfnb666 · 007over汉化",
+  "description": "Lower Tweak für Home Screen auf iOS 27.",
+  "section": "Home-Bildschirm",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Die Übersetzung von SpringBoard",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "kind": "note",
+      "title": "Eine übertragene Version des ursprünglichen Schreibens (Cypwn xyz.cypwn.low)."
+    }
+  ],
+  "script": "\nhook(\"UILabel\", \"setText:\", (self, orig, text) => {\n  try { if (pref(\"enabled\") && typeof text === \"string\") text = text.toLowerCase(); } catch (e) { }\n  return orig(text);\n});\nhook(\"UIButton\", \"setTitle:forState:\", (self, orig, title, state) => {\n  try { if (pref(\"enabled\") && typeof title === \"string\") title = title.toLowerCase(); } catch (e) { }\n  return orig(title, state);\n});\nlog(\"started\");\n"
+}

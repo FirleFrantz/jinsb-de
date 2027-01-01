@@ -1,0 +1,10 @@
+{
+  "id": "com.shef.nobolt",
+  "name": "NoBolt – Das versteckte Strom",
+  "version": "1.0-zh1",
+  "author": "Shef · 007over汉化",
+  "description": "Nobolt tweak für Status Bar auf iOS 27.",
+  "section": "Statusleiste",
+  "prefs": [],
+  "script": "// NoBolt — hides the charging lightning bolt inside the battery icon.\n// The battery view asks _shouldShowBolt before it draws the bolt: answer \"no\".\n\nfor (const name of [\"_UIBatteryView\", \"_UIStaticBatteryView\"]) {\n  if (!cls(name)) continue;\n  hook(name, \"_shouldShowBolt\", (self, orig) => 0);\n  log(\"NoBolt: hooked \" + name);\n}\nlog(\"NoBolt: ready\");\n"
+}

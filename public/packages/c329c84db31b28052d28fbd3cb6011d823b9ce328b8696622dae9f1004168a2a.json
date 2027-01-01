@@ -1,0 +1,36 @@
+{
+  "id": "com.jbjfnb666.folderplus",
+  "name": "FolderPlus – Vergrößern Sie die Ordner",
+  "version": "1.0-zh1",
+  "author": "jbjfnb666 · 007over汉化",
+  "description": "Folderplus tweak für Home Screen auf iOS 27.",
+  "section": "Home-Bildschirm",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "FolderPlus (Rennnummer + versteckte Titel)",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "rows",
+      "title": "Zahl der Zeilen der Symbole der Ordnung (4 Stücke)",
+      "kind": "slider",
+      "default": 5,
+      "min": 2,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "key": "hideTitle",
+      "title": "Verbergen Sie den Titel des Orders.",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "kind": "note",
+      "title": "FolderPlus lite Original-Kommandabend (Cypwn xyz.cypwn.folderplus)"
+    }
+  ],
+  "script": "\nfunction responds(o, s) { if (!o) return false; try { return !!o.call(\"respondsToSelector:\", s); } catch (e) { return false; } }\nhook(\"SBIconListFlowLayout\", \"maximumIconCount\", (self, orig) => {\n  if (pref(\"enabled\")) {\n    try {\n      const cfg = self.call(\"layoutConfiguration\");\n      if (cfg && responds(cfg, \"isOldFolder\") && cfg.call(\"isOldFolder\")) { let r = Number(pref(\"rows\")); if (!(r >= 2)) r = 5; if (r > 8) r = 8; return r * 4; }\n    } catch (e) { }\n  }\n  return orig();\n});\nhook(\"SBFolderTitleTextField\", \"setHidden:\", (self, orig, h) => orig((pref(\"enabled\") && pref(\"hideTitle\")) ? true : h));\nlog(\"started\");\n"
+}

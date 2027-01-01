@@ -1,0 +1,36 @@
+{
+  "id": "com.jbjfnb666.foldercontroller14",
+  "name": "FolderController14 – Vermittlung der Karten",
+  "version": "1.0-zh1",
+  "author": "jbjfnb666 · 007over汉化",
+  "description": "Foldercontroller14 tweak für Home Screen auf iOS 27.",
+  "section": "Home-Bildschirm",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Die Ecke/Runde des Orders",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "radius",
+      "title": "Die Ecke der Karte.",
+      "kind": "slider",
+      "default": 30,
+      "min": 0,
+      "max": 60,
+      "step": 2
+    },
+    {
+      "key": "hideBackground",
+      "title": "Die Karten im Laufe der",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "FolderController14 lite Original (Cypwn xyz.cypwn.foldercontroller14)."
+    }
+  ],
+  "script": "\nhook(\"SBFloatyFolderView\", \"cornerRadius\", (self, orig) => {\n  if (pref(\"enabled\")) { const r = Number(pref(\"radius\")); return (r >= 0 && r <= 60) ? r : 30; }\n  return orig();\n});\nhook(\"SBFolderBackgroundView\", \"didMoveToWindow\", (self, orig) => { orig(); if (pref(\"enabled\") && pref(\"hideBackground\")) self.call(\"setHidden:\", true); });\nhook(\"SBFolderBackgroundView\", \"setHidden:\", (self, orig, h) => orig((pref(\"enabled\") && pref(\"hideBackground\")) ? true : h));\nlog(\"started\");\n"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "aoiw.labelalpha",
+  "name": "LabelAlpha – Die Größe des Icon",
+  "version": "1.1-zh1",
+  "author": "Aoiw · 007over汉化",
+  "description": "Labelalpha tweak für Home Screen auf iOS 27.",
+  "section": "Home-Bildschirm",
+  "prefs": [
+    {
+      "key": "alpha",
+      "title": "Die Dunkelheit der Etikette",
+      "kind": "slider",
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ],
+  "script": "// LabelAlpha by Aoiw\nlet on = true;\nhook(\"SBIconView\", \"setIconLabelAlpha:\", (self, orig, alpha) => {\n  orig(on ? alpha * Number(pref(\"alpha\")) / 100 : alpha);\n});\nonSwitch(state => { on = state; log(\"LabelAlpha\", on ? \"on\" : \"off\"); });\n"
+}

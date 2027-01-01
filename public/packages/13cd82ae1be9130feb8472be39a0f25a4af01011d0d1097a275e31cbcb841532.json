@@ -1,0 +1,33 @@
+{
+  "id": "com.iosjs.carriertext",
+  "name": "Carrier Text – Schreiben von Netzwerk",
+  "version": "1.2",
+  "author": "iosjs",
+  "description": "Carriertext tweak für Status Bar auf iOS 27.",
+  "section": "Statusleiste",
+  "prefs": [
+    {
+      "kind": "note",
+      "title": "️ Geben Sie den Inhalt ein, den Sie unten anzeigen möchten"
+    },
+    {
+      "key": "carrier",
+      "title": "Zeige den Text",
+      "kind": "text",
+      "default": ""
+    },
+    {
+      "kind": "note",
+      "title": "Wollt = Keine Änderung und Wiederherstellung des ursprünglichen Namens des Betreibers."
+    },
+    {
+      "kind": "note",
+      "title": "Nachdem die Änderungen durchgeführt wurden, entfernen Sie jinsb und reinigen Sie es, um wirksam zu sein."
+    },
+    {
+      "kind": "note",
+      "title": "— Quelle iosjs · Autor iosjs"
+    }
+  ],
+  "script": "// CarrierText v1.1 - 类名按真机日志修正为 STUIStatusBarStringView\nconst CARRIERS = [\"中国联通\", \"China Unicom\", \"中国移动\", \"China Mobile\", \"中国电信\", \"China Telecom\"];\nfunction wanted() { const t = pref(\"carrier\"); return t ? String(t) : \"\"; }\nhook(\"STUIStatusBarStringView\", \"setText:\", (self, orig, text) => {\n  const t = wanted();\n  if (t && CARRIERS.includes(String(text))) orig(t);\n  else orig(text);\n});\nfunction refresh() {\n  const t = wanted();\n  if (!t) return;\n  for (const v of views(\"STUIStatusBarStringView\")) {\n    try { if (CARRIERS.includes(String(v.text()))) v.setText_(t); } catch (e) {}\n  }\n}\nrefresh();\nonPrefs(refresh);\nevery(5, refresh);\n"
+}

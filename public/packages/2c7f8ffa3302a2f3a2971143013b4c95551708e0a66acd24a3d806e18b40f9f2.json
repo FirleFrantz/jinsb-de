@@ -1,0 +1,21 @@
+{
+  "id": "com.jbjfnb666.appswitchergrid",
+  "name": "AppSwitcherGrid – Der Vater hat ein Netzwerk.",
+  "version": "1.0-zh1",
+  "author": "jbjfnb666 · 007over汉化",
+  "description": "Appswitchergrid tweak für Dock auf iOS 27.",
+  "section": "Dock",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Netzwerkkonvertierung im iPad",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "kind": "note",
+      "title": "Die Originalversion von AppSwitcherGrid."
+    }
+  ],
+  "script": "\nhook(\"SBAppSwitcherSettings\", \"switcherStyle\", (self, orig) => pref(\"enabled\") ? 2 : orig());\nlog(\"started\");\n"
+}

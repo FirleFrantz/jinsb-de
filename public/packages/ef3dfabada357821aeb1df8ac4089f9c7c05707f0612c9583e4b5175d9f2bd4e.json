@@ -1,0 +1,33 @@
+{
+  "id": "com.iosjs.wifiname",
+  "name": "Wi-Fi – Namen von Wi-Fi",
+  "version": "3.1",
+  "author": "iosjs",
+  "description": "Wifiname tweak für Status Bar auf iOS 27.",
+  "section": "Statusleiste",
+  "prefs": [
+    {
+      "kind": "note",
+      "title": "️ Geben Sie den Inhalt ein, den Sie unten anzeigen möchten"
+    },
+    {
+      "key": "wifiname",
+      "title": "Zeige den Text",
+      "kind": "text",
+      "default": ""
+    },
+    {
+      "kind": "note",
+      "title": "Beispiele für das Format: WiFi / WiFi / [WiFi]"
+    },
+    {
+      "kind": "note",
+      "title": "Nach der Änderung entfernen Sie jinsb und reinigen Sie, um wirksam zu sein."
+    },
+    {
+      "kind": "note",
+      "title": "— Quelle iosjs · Autor iosjs"
+    }
+  ],
+  "script": "// WiFiName 3.1：文字标签直接挂在 Wi-Fi 图标视图上，关裁剪\nfunction wanted() { const t = pref(\"wifiname\"); return t ? String(t) : \"\"; }\nlet label = null;\nfunction apply() {\n  const t = wanted();\n  const vs = views(\"STUIStatusBarImageView\");\n  if (!vs.length) return;\n  const sorted = vs.slice().sort((a, b) => a.frame()[0] - b.frame()[0]);\n  const wifi = sorted[sorted.length - 1];\n  try {\n    if (!t) { wifi.setAlpha_(1); if (label) label.setHidden_(true); return; }\n    wifi.setAlpha_(0);\n    whenGone(wifi, \"setAlpha:\", 1);\n    let s = wifi;\n    for (let i = 0; i < 4 && s; i++) { try { s.setClipsToBounds_(false); } catch (e) {} s = s.superview(); }\n    const f = wifi.frame();\n    if (!label) {\n      label = cls(\"UILabel\").alloc().initWithFrame_([-64, 0, 80, f[3]]);\n      label.setTextAlignment_(2);\n      wifi.addSubview_(label);\n    }\n    label.setFrame_([-64, 0, 80, f[3]]);\n    label.setFont_(cls(\"UIFont\").systemFontOfSize_weight_(13, 0.4));\n    label.setText_(t);\n    label.setTextColor_(cls(\"UIColor\").whiteColor());\n    label.setHidden_(false);\n  } catch (e) { log(\"[WiFiName] error \" + e); }\n}\napply();\nonPrefs(apply);\nevery(3, apply);\n"
+}

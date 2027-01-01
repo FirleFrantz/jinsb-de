@@ -1,0 +1,45 @@
+{
+  "id": "reynard-default",
+  "name": "BrowserRedirect",
+  "version": "1.1.2",
+  "author": "local",
+  "description": "BrowserRedirect: öffnet Weblinks im bevorzugten Browser anstatt Safari. / BrowserRedirect: открывает ссылки в предпочтительном браузере. / BrowserRedirect:使用首选浏览器打开链接, ersetzt Safari.",
+  "section": "Werkzeuge",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Browser-Links neu anrufen",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "destinationBundleID",
+      "title": "Destination App Bundle ID",
+      "kind": "text",
+      "default": "com.minh-ton.Reynard"
+    },
+    {
+      "key": "destinationScheme",
+      "title": "Destination URL scheme",
+      "kind": "text",
+      "default": "reynard"
+    },
+    {
+      "key": "destinationAction",
+      "title": "Destination URL Aktion",
+      "kind": "text",
+      "default": "open"
+    },
+    {
+      "key": "sourceBundleIDs",
+      "title": "Quelle browser bundle IDs",
+      "kind": "text",
+      "default": "com.apple.mobilesafari,org.mozilla.ios.Firefox,com.google.chrome.ios,com.brave.ios.browser"
+    },
+    {
+      "kind": "note",
+      "title": "Verwenden Sie comma-separierte Paket-IDs. Die Ziel-App muss scheme://action?url=... unterstützen; der jinsb-Tweak-Schalter muss auch aktiv sein."
+    }
+  ],
+  "script": "// BrowserRedirect for jinsb.\n// Rewrites FrontBoard's __PayloadURL through FBSOpenApplicationOptions.dictionary.\n// On newer iOS the request has no URL/setURL: selector; mutating an assumed KVC\n// key can appear to succeed while FrontBoard continues using its original\n// payload dictionary.\n\nconst defaultBrowsers = [\n  \"com.apple.mobilesafari\",\n  \"org.mozilla.ios.Firefox\",\n  \"com.google.chrome.ios\",\n  \"com.brave.ios.browser\"\n];\n\nfunction settingString(key, fallback) {\n  try {\n    const value = String(pref(key) || \"\").trim();\n    return value || fallback;\n  } catch (e) {\n    return fallback;\n  }\n}\n\nfunction sourceBrowsers() {\n  const raw = settingString(\"sourceBundleIDs\", defaultBrowsers.join(\",\"));\n  const values = raw.split(\",\").map(value => value.trim()).filter(value => value.length > 0);\n  return values.length ? values : defaultBrowsers;\n}\n\nfunction destinationBundleID() {\n  return settingString(\"destinationBundleID\", \"com.minh-ton.Reynard\");\n}\n\nfunction destinationPrefix() {\n  const scheme = settingString(\"destinationScheme\", \"reynard\").replace(/[^A-Za-z0-9+.-]/g, \"\");\n  const action = settingString(\"destinationAction\", \"open\").replace(/[^A-Za-z0-9._-]/g, \"\");\n  return (scheme || \"reynard\") + \"://\" + (action || \"open\") + \"?url=\";\n}\n\nfunction short(value) {\n  const text = String(value || \"\");\n  return text.length > 240 ? text.substring(0, 240) + \"…\" : text;\n}\n\nfunction payloadURL(options) {\n  try {\n    if (!options) {\n      log(\"options: nil\");\n      return null;\n    }\n    if (options.respondsToSelector_(\"dictionary\")) {\n      const dictionary = options.dictionary();\n      if (dictionary && typeof dictionary === \"object\") {\n        const value = dictionary[\"__PayloadURL\"];\n        if (value !== undefined && value !== null) {\n          log(\"payload from dictionary:\", short(value));\n          return String(value);\n        }\n        log(\"options dictionary has no __PayloadURL\");\n      } else {\n        log(\"options dictionary returned\", short(dictionary));\n      }\n    } else {\n      log(\"options has no dictionary method\");\n    }\n    const description = String(options);\n    const match = description.match(/__PayloadURL\\s*=\\s*([^;\\n}]+)/);\n    log(\"payload from description:\", short(match ? match[1].trim() : \"none\"));\n    return match ? match[1].trim() : null;\n  } catch (e) {\n    log(\"payload read failed:\", short(e));\n    return null;\n  }\n}\n\nfunction rewritePayload(options) {\n  const payload = payloadURL(options);\n  if (!payload) {\n    log(\"rewrite skipped: no payload\");\n    return false;\n  }\n\n  let original = null;\n  const wrapped = payload.match(/^x-safari-(https?):\\/\\//i);\n  const direct = payload.match(/^(https?):\\/\\//i);\n  if (wrapped) original = wrapped[1].toLowerCase() + \"://\" + payload.substring(wrapped[0].length);\n  else if (direct) original = direct[1].toLowerCase() + \"://\" + payload.substring(direct[0].length);\n  if (!original) {\n    log(\"rewrite skipped: unsupported payload:\", short(payload));\n    return false;\n  }\n\n  const replacement = destinationPrefix() + encodeURIComponent(original);\n  try {\n    if (!options.respondsToSelector_(\"dictionary\") || !options.respondsToSelector_(\"setDictionary:\")) {\n      log(\"rewrite failed: dictionary setter unavailable\");\n      return false;\n    }\n    const oldDictionary = options.dictionary();\n    if (!oldDictionary || typeof oldDictionary !== \"object\") {\n      log(\"rewrite failed: dictionary unavailable\");\n      return false;\n    }\n    const dictionary = {};\n    for (const key of Object.keys(oldDictionary)) dictionary[key] = oldDictionary[key];\n    dictionary[\"__PayloadURL\"] = replacement;\n    options.setDictionary_(dictionary);\n    let actual = null;\n    if (options.respondsToSelector_(\"url\")) {\n      const url = options.url();\n      if (url && url.respondsToSelector_(\"absoluteString\")) actual = String(url.absoluteString());\n    }\n    const prefix = destinationPrefix();\n    if (!actual || actual.indexOf(prefix) !== 0) {\n      const wrapped = cls(\"NSURL\").URLWithString_(replacement);\n      if (wrapped) {\n        dictionary[\"__PayloadURL\"] = wrapped;\n        options.setDictionary_(dictionary);\n        if (options.respondsToSelector_(\"url\")) {\n          const url = options.url();\n          if (url && url.respondsToSelector_(\"absoluteString\")) actual = String(url.absoluteString());\n        }\n      }\n    }\n    const verified = !!actual && actual.indexOf(prefix) === 0;\n    log(\"payload rewrite\", original, \"=>\", replacement, \"verified URL:\", verified);\n    return verified;\n  } catch (e) {\n    log(\"payload dictionary rewrite failed:\", short(e));\n  }\n  return false;\n}\n\nconst optionsHooked = hook(\"FBSystemServiceOpenApplicationRequest\", \"setOptions:\",\n  (self, orig, options) => {\n    log(\"options hook called; enabled:\", !!pref(\"enabled\"), \"class:\", short(cls(\"FBSystemServiceOpenApplicationRequest\")));\n    const rewritten = pref(\"enabled\") && rewritePayload(options);\n    log(\"options hook rewrite result:\", rewritten);\n    if (rewritten) {\n      const destination = destinationBundleID();\n      log(\"options hook selecting destination:\", destination);\n      self.setBundleIdentifier_(destination);\n    }\n    const result = orig(options);\n    return result;\n  });\n\nconst bundleHooked = hook(\"FBSystemServiceOpenApplicationRequest\", \"setBundleIdentifier:\",\n  (self, orig, bundleID) => {\n    const requested = String(bundleID || \"\");\n    log(\"bundle hook called:\", requested, \"enabled:\", !!pref(\"enabled\"));\n    if (pref(\"enabled\") && sourceBrowsers().indexOf(requested) >= 0) {\n      const destination = destinationBundleID();\n      log(\"redirecting browser bundle:\", requested, \"->\", destination);\n      return orig(destination);\n    }\n    return orig(bundleID);\n  });\n\nlog(\"loaded; destination:\", destinationBundleID(), destinationPrefix(), \"payload hook:\", optionsHooked, \"bundle hook:\", bundleHooked);\n"
+}

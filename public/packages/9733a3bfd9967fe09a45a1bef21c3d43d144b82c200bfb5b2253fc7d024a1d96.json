@@ -1,0 +1,27 @@
+{
+  "id": "com.jbjfnb666.blankicons",
+  "name": "BlankIcons – Icon für den leeren Platz",
+  "version": "1.0-zh1",
+  "author": "jbjfnb666 · 007over汉化",
+  "description": "Blankicons tweak für Privatsphäre auf iOS 27.",
+  "section": "Datenschutz",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Ändern Sie die aufgeführten Symbole in leere",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "bundles",
+      "title": "Gruppen-ID für den Leere (die durch Spuren getrennt)",
+      "kind": "text",
+      "default": ""
+    },
+    {
+      "kind": "note",
+      "title": "Die Version der Befragung der ursprünglichen BlankIcons (Cypwn xyz.cypwn.blankicons)."
+    }
+  ],
+  "script": "\nfunction responds(o, s) { if (!o) return false; try { return !!o.call(\"respondsToSelector:\", s); } catch (e) { return false; } }\nfunction listed(bid) {\n  const list = String(pref(\"bundles\") || \"\"); if (!list.length || !bid) return false;\n  for (const s of list.split(/[,\\s]+/)) if (s && s === bid) return true;\n  return false;\n}\nfunction apply(v) {\n  if (!v || !responds(v, \"icon\")) return;\n  try {\n    const ic = v.call(\"icon\"); if (!ic || !responds(ic, \"applicationBundleID\")) return;\n    const bid = String(ic.call(\"applicationBundleID\"));\n    const hide = !!pref(\"enabled\") && listed(bid);\n    if (responds(v, \"setAlpha:\")) v.call(\"setAlpha:\", hide ? 0.0 : 1.0);\n  } catch (e) { }\n}\nhook(\"SBIconView\", \"layoutSubviews\", (self, orig) => { orig(); apply(self); });\nhook(\"SBIconView\", \"didMoveToWindow\", (self, orig) => { orig(); apply(self); });\nlog(\"started\");\n"
+}
