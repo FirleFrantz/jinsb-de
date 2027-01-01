@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - sync.py
+      - localize_packages.py
       - sources.json
       - requirements.txt
       - .github/workflows/sync.yml
@@ -36,11 +37,13 @@ jobs:
           python -m pip install -r requirements.txt
       - name: Translate changed metadata
         run: python sync.py
+      - name: Localize verified external settings
+        run: python localize_packages.py
       - name: Save generated index and translation cache
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add public/repo.json translations.json
+          git add public translations.json package-cache.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update German JinSB mirror'
             git push
