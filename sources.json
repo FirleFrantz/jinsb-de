@@ -5,5 +5,11 @@
   {
     "url": "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
     "exclude_ids": ["io.github.strezzy.canopy"]
+  },
+  {
+    "url": "https://nezumi0627.github.io/nezu-tweaks/repo.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json"
   }
 ]
