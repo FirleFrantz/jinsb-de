@@ -1,0 +1,9 @@
+[
+  {
+    "url": "https://raze-ux.github.io/jinsb_repo/repo.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
+    "exclude_ids": ["io.github.strezzy.canopy"]
+  }
+]
