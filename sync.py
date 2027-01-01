@@ -32,24 +32,63 @@ def write_json(path, value):
     with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as f:
         f.write(data); tmp = Path(f.name)
     tmp.replace(path)
-def get_source():
+    
+def fetch_source(url):
     for attempt in range(3):
         try:
-            req = Request(SOURCE, headers={"User-Agent":"JinSB-DE-Mirror/1.0", "Accept":"application/json"})
-            with urlopen(req, timeout=60) as resp:
-                if urlsplit(resp.geturl()).scheme != "https": raise ValueError("Unsafe redirect")
-                data=resp.read(LIMIT+1)
-            if len(data)>LIMIT: raise ValueError("Source too large")
+            req = Request(url, headers={
+                "User-Agent": "JinSB-DE/1.0"
+            })
+            with urlopen(req, timeout=60) as response:
+                if urlsplit(response.geturl()).scheme != "https":
+                    raise ValueError("Unsafe redirect")
+                data = response.read(LIMIT + 1)
+
+            if len(data) > LIMIT:
+                raise ValueError("Source too large")
+
             return json.loads(data)
         except Exception:
-            if attempt==2: raise
+            if attempt == 2:
+                raise
             time.sleep(2**attempt)
-def absolute_url(value):
-    resolved=urljoin(SOURCE,value)
-    u=urlsplit(resolved)
-    if u.scheme!="https" or not u.hostname or u.username or u.password:
-        raise ValueError("Unsupported package URL: "+str(value))
+
+
+def absolute_url(value, base=SOURCE):
+    resolved = urljoin(base, value)
+    u = urlsplit(resolved)
+    if u.scheme != "https" or not u.hostname or u.username or u.password:
+        raise ValueError("Unsupported URL: " + str(value))
     return resolved
+    
+def get_source():
+    sources = read_json(ROOT / "sources.json")
+    merged = None
+    seen = set()
+
+    for source in sources:
+        url = absolute_url(source["url"])
+        excluded = set(source.get("exclude_ids", []))
+        data = fetch_source(url)
+        packages = validate(data)
+
+        if merged is None:
+            merged = copy.deepcopy(data)
+            merged["packages"] = []
+
+        for package in packages:
+            if package["id"] in seen or package["id"] in excluded:
+                continue
+
+            for key in ("file", "icon"):
+                if package.get(key) and not package[key].startswith("data:"):
+                    package[key] = absolute_url(package[key], url)
+
+            merged["packages"].append(package)
+            seen.add(package["id"])
+
+    return merged
+
 def validate(source, old_count=0, allow_drop=False):
     if not isinstance(source, dict) or not isinstance(source.get("packages"),list):
         raise ValueError("Invalid source structure")
