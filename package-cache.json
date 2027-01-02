@@ -188,26 +188,12 @@
     "id": "com.smash.leytv.infinite",
     "version": "1.0-zh1"
   },
-  "5489fcf8f2d84f9c52f430dfe29203cdf6fbb044d33d40cde0bf595467b7d903": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.qimaolite-1.2-zh1.json",
-    "original_sha256": "0253988d0f68b49730b55501ebcf5755b7eee2657ee5fabbeed76d5e4909501a",
-    "localized_sha256": "2f8461e044705c925be0d22276f3bfc53afd5e46454dc3c9230959aa6edd9738",
-    "id": "com.jq.qimaolite",
-    "version": "1.2-zh1"
-  },
   "10a905857f3d14ddbbb549b511e7cf7dbd6cb5f4027fbf91209d5035558191d7": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.spotifylite-1.1-zh1.json",
     "original_sha256": "09f2e62603470de1402bf1ada5160e75b99f13f1fb6650b0be85d653875fe716",
     "localized_sha256": "0ac62aa66b5419a3e58a252ff8ea8e804ee87cbe6c34b86a505e9b9e643cd33c",
     "id": "com.jq.spotifylite",
     "version": "1.1-zh1"
-  },
-  "7a9063aec126b4abca42927cf3f453b5a688e731965b054411c0c9f98def59ba": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.fanqielite-1.5-zh1.json",
-    "original_sha256": "d571091297493870303606fc380ac4ea88c2ef83bc5c03d5e95ac17e4695faad",
-    "localized_sha256": "0955c1cf47fe0a990b8d7aa98f81f7c6a60a08816aea2a121d073b35cbb8b2b1",
-    "id": "com.jq.fanqielite",
-    "version": "1.5-zh1"
   },
   "3dde1d254462e35f8537626e108aa6281322e63e46b4aa283686ecc0ee40e61f": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.youtubelite-1.8-zh1.json",
@@ -229,13 +215,6 @@
     "localized_sha256": "6daf01e3281ca32537be47b74ff5fc99ff204b5ede526708582d7487030a62fc",
     "id": "com.lebang.douyinclean",
     "version": "2.3.2"
-  },
-  "48ec297b765b8a0d7db9563a3d2d48bdefdb6e1463055a58c6cf2a2e2f550107": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.bytevalley.spotify.lyrics-0.0.7-js.3.json",
-    "original_sha256": "d07f421e70aa72ef13846f20c91c477620061ff125de1ba446d1142647c1be5a",
-    "localized_sha256": "da961f98736a8ce5ae264afba7de9d4258dab1adac60d5c0e36b9bfd339a6a5f",
-    "id": "com.bytevalley.spotify.lyrics",
-    "version": "0.0.7-js.3"
   },
   "820bb5070ec6b7399c4c97e35af6b236693ab36681734afdc8d3a457148fedf3": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiaom.meitu.adloc-1.13.json",
@@ -397,13 +376,6 @@
     "localized_sha256": "566769bf8259e8f94a078fd1e2a93c10efecd589b55c46098dcd569ac3f5d6f0",
     "id": "com.34306.wechat-lite",
     "version": "1.0-zh1"
-  },
-  "6ba201e3c781e0472fe46b6f338e3650920f8cb53643e71089b826d303c7b6a4": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.boshao.wechatlite-0.3-zh1.json",
-    "original_sha256": "19a651240f0639d7f5de0314bdec7501d5c38cd14988a8e8888d47f99da5164d",
-    "localized_sha256": "ca94584e738742a3e7786ee8c0188cfe814a9ffa857f8b200ee7a4f2ee0e16f9",
-    "id": "com.boshao.wechatlite",
-    "version": "0.3-zh1"
   },
   "7d1e294057ddcfd4ffb2cc7ed5b2a3386f3f809a4187433bb15355ce330e9759": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.laoda.wechathelper-1.3.json",
@@ -629,13 +601,6 @@
     "id": "com.mrp0tat00.cask3.wechat",
     "version": "1.3-zh1"
   },
-  "d4bc61de701d263adb2f814c06c26b24823c2ca1ade9c71e3e24d20c6b8eef43": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.settings-1.0-zh1.json",
-    "original_sha256": "2ce105ef9997e218da214cc8e1f37f884788436ccec482ea4f1605e74c9b1a2f",
-    "localized_sha256": "899f695d44ada0bd5a24634858f9661c81634a19ad5765067485b77b171085a6",
-    "id": "com.hann.cask.settings",
-    "version": "1.0-zh1"
-  },
   "e1959f7b2c674955b99a68f42c13b2a1d48e51c71147806ec5942b0557c6f36f": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.files-1.0-zh1.json",
     "original_sha256": "40c34deb58785c0c79334c43df79715830415264b3988f94ad92fe00a567a248",
@@ -741,13 +706,6 @@
     "id": "com.ajie.cask3.qqmusic",
     "version": "1.0.6"
   },
-  "602b53c83b842b0e3d44498f04a9327cc04404f90861c76dd99fdc2edd9497f6": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.shortcuts-1.0.6.json",
-    "original_sha256": "a5eb7871de399d4144b62111329223a360a38cfca5f48d4e1800a476a3fe54e3",
-    "localized_sha256": "fb7dd64d5942d5e08fb0e2041dce693591ec5590a6c6d08b21dd1ef4dc1bf6b3",
-    "id": "com.ajie.cask3.shortcuts",
-    "version": "1.0.6"
-  },
   "bc1de18d5e3fb4b407768f195184d3ba115544348a1d31913015f2d679a63b13": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.pinduoduo-1.0.6.json",
     "original_sha256": "b856c7855246f9a89038c29c5fd417f75fce51a6012f5edf01b999644e42ad81",
@@ -832,26 +790,12 @@
     "id": "com.adnan120hz.dynamicislanddemonslayer",
     "version": "1.0.0"
   },
-  "b4b83fd653e23294d79b078f096335d5b00dc872aae709d1cf7e971efcf138ad": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.islandlyrics-0.20.0.json",
-    "original_sha256": "8966a7472be30542b21b4d0e4fc931285542b758a8c23e0a060fcf4c9ce3dbea",
-    "localized_sha256": "04f373c5cef3aa960888bffe3381ca04fd138b06f04b7973b59aa8a13ed4211c",
-    "id": "my.source.islandlyrics",
-    "version": "0.20.0"
-  },
   "67c650b1b85ea9d659f50d0089736503544c8f8dd58f2aa22221ed9106c8ef6c": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.neteaselyrics-0.1.0.json",
     "original_sha256": "bc33f40d8c05df917efcd2861d1a77bdcdc7b2f3228fa2387da6257ae80e0385",
     "localized_sha256": "1c68d6fd62a809fed501a4434af895292f920bec5cbe890aff4be6ad013b38cc",
     "id": "my.source.neteaselyrics",
     "version": "0.1.0"
-  },
-  "c70e17088ac268d6b087153ac43d3c013c40fbd4e7bc8ab515f58add2a7783b5": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.qqmusiclyrics-0.2.0.json",
-    "original_sha256": "0d8969e6cb82c06a7db05a2bf0f59dec37e9b8f23c294d452a51ae7ab860c67f",
-    "localized_sha256": "1a434ddea12e4886540d26900aad09e56972c4100da0062280743f8804ab0a41",
-    "id": "my.source.qqmusiclyrics",
-    "version": "0.2.0"
   },
   "7988c81a9dabca8dddff0d5fafd81b7c4e9baa3c81d2717eaa9a2eaa075f11bb": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislandpokemon-1.0.0.json",
@@ -916,13 +860,6 @@
     "id": "com.port.batteryface",
     "version": "0.3-zh1"
   },
-  "796b6ef38279b8e3defdb53f342b5af787831603b2658c5c723984b46b88277d": {
-    "original_url": "https://repo.rin.pink/jinsb/packages/pink.rin.batterygif-1.0.0.json",
-    "original_sha256": "7d9a5486a47fec292d51dc7e65c1ef3cf046b94cceb668ed80d9a5fc24dc65e1",
-    "localized_sha256": "6900cd93b42419b700fc55209adad94fa8392dcc781160ab7e14296f49a2c91d",
-    "id": "pink.rin.batterygif",
-    "version": "1.0.0"
-  },
   "988b6af414a475b1da8ca97e2286cce2c60cfb02a65d995a98f585f69af209b9": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.lsnguyen.ios26battery-1.0.1-zh1.json",
     "original_sha256": "68066a346f684c056f16fd94f133cba65eb8ab14a7f548584104d6efa58f05ba",
@@ -943,13 +880,6 @@
     "localized_sha256": "6bdf50f971a712be09a04b8c3bf37082e9f5aff86fe7c37d29c0e95d44771bd5",
     "id": "com.houdini27.batterylab",
     "version": "1.0-zh1"
-  },
-  "f5488b595a6c0ef8609bd3de6e7d52a347a4234df99af241ce81a34365206392": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.bvn.jinsb.batterydetails-1.0.1-zh2.json",
-    "original_sha256": "2ccf5fbaf69f123df0ad2652d0dff625aa23ca398e301c455ab484cbffbfee40",
-    "localized_sha256": "9906d38f3e8feb0850ee404b0837d1b84bcff08815716cff21cb33dcae12368b",
-    "id": "com.bvn.jinsb.batterydetails",
-    "version": "1.0.1-zh2"
   },
   "67e1a94022ae1af3e6841199a78b3271803ed3ee44d060e6f1f902daed9c708d": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.charlesqin7.vpnindicator-1.1.1-zh1.json",
@@ -986,26 +916,12 @@
     "id": "com.lxr.rainbowbar",
     "version": "1.0-zh1"
   },
-  "d6dc1f68a2705a544f5a39854e80e0c469d81429491e82a9fd018c9ea57046de": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sbsize-2.2-zh1.json",
-    "original_sha256": "74752b7c57932d17262bc148abca9f4252fdaa43e2ccc48cbbb1ba03fa2886f4",
-    "localized_sha256": "d51f617d7a3c01cacfcdf0c4ac02eab239761d3dfe9d9f450f105f659cf54f2d",
-    "id": "com.custom.sbsize",
-    "version": "2.2-zh1"
-  },
   "b251dd521c3e077e99462d9589a9d962008ee56f53e8a793294637550620f5fb": {
     "original_url": "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/packages/com.34306.duobar-2.0-beta.1.json",
     "original_sha256": "36db4607b74024794f3f0c89e3802c28971020fb76d8683914da83ad934e1e10",
     "localized_sha256": "2b9b9fbe2a9a23054fffd8cbbbb860abf1c1eaaba73289b1093ce1aacab8806e",
     "id": "com.34306.duobar",
     "version": "2.0-beta.1"
-  },
-  "59ce57f016c904d37ecb3fba875ce2a8e6d58f19a71ed9aac1086d9f21400ee2": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiemu.duobar-1.1.20-zh1.json",
-    "original_sha256": "a1d73c7d0bbd6bc22b724c3c95b5be51238b15b524caca952dd64038222868d2",
-    "localized_sha256": "1e8ceaa1e61d1a79f3782b8ecf55e6ce39646e69ad035451ec11768158612783",
-    "id": "com.xiemu.duobar",
-    "version": "1.1.20-zh1"
   },
   "110bf0a10801f7f7b4effbc7c632baa03af385693f916d044a9e8ca17d39e72b": {
     "original_url": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/packages/io.github.elixss.duoleft-1.4.json",
@@ -1034,13 +950,6 @@
     "localized_sha256": "b1bc1b1fc0de09018da0264854e7b9e7d653106b0d4650849e3822d53711c507",
     "id": "local.jinsb.lsseconds",
     "version": "0.1.0-zh2"
-  },
-  "dc027669c75c90165d64f4b17e57d48ef73fc3b69160ed38f63bdb7adb5b1ec2": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.seconds.bar-0.2.2-zh1.json",
-    "original_sha256": "9125495c3989dc2bc807ccb9e05d8c5491781468fdea8ac478e10a1d1fbb796d",
-    "localized_sha256": "21c9fc16649055ea1470c06c4a6bf99dc2627059766dab34477364b0fb4fc84a",
-    "id": "io.github.mattisklein.seconds.bar",
-    "version": "0.2.2-zh1"
   },
   "fef30230135321a0adc09989a7d2191e392b97a355253da6258522e4a8c816b5": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislandnaruto-1.0.1-zh1.json",
@@ -1084,13 +993,6 @@
     "id": "com.local.thinbar",
     "version": "0.2.0-zh1"
   },
-  "c7c03a35293f0749826e5ce90103d5cdceda0194b5681475713ed24df10cf165": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leslie.nethudplus-1.1.json",
-    "original_sha256": "4455f2c4de2b495e60ee07ea6b7231a347ae99f769457f94fb8cd5e1877ccea3",
-    "localized_sha256": "7ae849034805cb6c1cd11f608eb11c17029653fb4cc7fc731c8f4ba85915fb9e",
-    "id": "com.leslie.nethudplus",
-    "version": "1.1"
-  },
   "2e8027fe0f392d328da9032c2e2749cdee94682417a19cc01d2f9c2ae94c03be": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.battery26-2.1-zh1.json",
     "original_sha256": "e7bcd41f7d3fb50c0334b1c5182a978fde36cd81e64a673cba3f372756b446c7",
@@ -1125,13 +1027,6 @@
     "localized_sha256": "911160ddf91a11702f422fc051a794f85e6453a04077ec6c5a3d0fa5d5da5a18",
     "id": "com.amania.islandoffset",
     "version": "1.0-zh1"
-  },
-  "c6aa6176acd879a513c86e1969c0a90385611878588b00591bd8b3381f42b502": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.charlesqin7.nethudadaptive-1.0.3-zh1.json",
-    "original_sha256": "22fa8daa9db78d02fab75d6ea48aae80e2ad613ab44549406c31669c024c13e0",
-    "localized_sha256": "a1479ff1d060af1c4367d4b1db2d4541e35a58f59d48782f3113a57300e7c25b",
-    "id": "com.charlesqin7.nethudadaptive",
-    "version": "1.0.3-zh1"
   },
   "97bf83a9adb23f19e75e0e15e5173795f3aaac98a903f7240d4a75e323a39d3e": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.dynamicislandcredits-1.0.2-zh1.json",
@@ -1230,13 +1125,6 @@
     "localized_sha256": "09bb6782657349cb206716e73def299576223a32ab8563da498da4e333fafbc8",
     "id": "com.houdini27.batterypill",
     "version": "1.0-zh1"
-  },
-  "c737216dcc1dccb41ca63762b38fc9379023118389c5b4f1382e43ef8f48094d": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.charlesqin7.secondplus-1.3.0-zh1.json",
-    "original_sha256": "5e3d318585e45d68420fd81b3b09be97427039b1141602526c742f99c6506b01",
-    "localized_sha256": "5d9eac209c85a41d44e38ebe8d1414708b47865827b7583a2e0d1ec8c81e374b",
-    "id": "com.charlesqin7.secondplus",
-    "version": "1.3.0-zh1"
   },
   "46ea985fa4d7fd291a0f0bd8b556b911b3b9e5ad391fbb93ac2dd1b64dc1e8e5": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.statusplus-1.0-zh1.json",
@@ -1419,13 +1307,6 @@
     "localized_sha256": "6a68b54f9cf2e8b240461450f1de9959d5db9c95598728b96f1ae3db62c5d101",
     "id": "com.houdini27.foldercustomizer",
     "version": "1.0-zh1"
-  },
-  "54e8a152f163b184906780bf567af3d3471ccfd40a19cef6989866217621c29b": {
-    "original_url": "https://jinsb.killed.wtf/packages/gravity-1.0.40.json",
-    "original_sha256": "3e38bf9347395e8a8642bf0ce5e2ddb10caa20eddecf2931f979d1e257af43c5",
-    "localized_sha256": "a65d28979501a54770eba1c7720f525535358627e30330f86d96e951695e88d7",
-    "id": "gravity",
-    "version": "1.0.40"
   },
   "94846902f6dd6cd20470c649d1f021a1ca4cbda5885c344dfd4bab4ff4965d2a": {
     "original_url": "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/packages/com.mrp0tat00.gravitylite-1.1.json",
@@ -1630,13 +1511,6 @@
     "id": "aoiw.snowfall",
     "version": "1.1-zh1"
   },
-  "4afd71f3561506c2509e10ae67271c436491992ae54ee47116cb634e40fc67dd": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.snowtweak.jinsb.snow-0.1.0-alpha.11-zh1.json",
-    "original_sha256": "1c9745ddd30dace256c1a4480906da3d89e8384fee5b0d72dd28a8c09ae11d7f",
-    "localized_sha256": "6d6d959f68472fd82312b5d9c0233d3ca741f1dba7b613fab8c3215eabe7899a",
-    "id": "com.snowtweak.jinsb.snow",
-    "version": "0.1.0-alpha.11-zh1"
-  },
   "93a71f61e6588fdb711c3c137d0a1387a553cc1d32d5f6aa07ee0c8eebd1ad8a": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.applibraryplus-1.0-zh1.json",
     "original_sha256": "18543501cfde72223f221e01d0a05837c664afc029ac20f62a8cc0e136872b14",
@@ -1784,34 +1658,6 @@
     "id": "com.alaaya.hidebar",
     "version": "1.0"
   },
-  "9f19d03b7e3a110ef895cb9a5583b4c75f75de21074a255355b40193440c9b15": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.crt-0.1.0-zh1.json",
-    "original_sha256": "b72c6a9342f8712a998e259047ae3c9dfe9573509637053805fefb5887b3e8ee",
-    "localized_sha256": "7d27ded41e9f1ba104f4251ea9478a43c05c7a0e739b9db4b4f89158a4c10f7d",
-    "id": "dev.0ruka.crt",
-    "version": "0.1.0-zh1"
-  },
-  "08b3d5c98d73a3bfc6878d775abd401fe14c630c3dd45d8326daa41c2a3a0dcc": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.bloom-2.1.1-zh1.json",
-    "original_sha256": "b304fc4b28513b455fe84337c4f73fb7b1e5aca4759ee217fe8368cbc7a1deb7",
-    "localized_sha256": "a0eacdce27b67f016cb7baf45b01a7641f7fb58e1118668991338eaacbe8cd08",
-    "id": "io.github.justaiden9.bloom",
-    "version": "2.1.1-zh1"
-  },
-  "ef4269d27047a5fcd4453f1baaf5c3c292acc70861f4ca3e663be924637a9cc8": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.butterflycrusader.videowallpaper-1.4-zh1.json",
-    "original_sha256": "71273ba112c8520f4b8101e2b931aca4bafaaaf5d08e0565d344ff11d785e784",
-    "localized_sha256": "2f31e6f006c6f2b70ceb3170a985035ff483c9d7507b4cbd150cb603ae3af49e",
-    "id": "com.butterflycrusader.videowallpaper",
-    "version": "1.4-zh1"
-  },
-  "b6996b48ddec89464321307b8558d7a37aed5be2ff8867ba7e9e3f3ac556980e": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.drift-1.0.8-zh1.json",
-    "original_sha256": "ecc4fca48050378fcc21556ce38c47ba562422569e3dd7cddffbc8b89626579a",
-    "localized_sha256": "63d589f7d56e255a3942b0a2fd62a450041944dbe6c274eefda6acf2da021d37",
-    "id": "io.github.justaiden9.drift",
-    "version": "1.0.8-zh1"
-  },
   "eb54359114e1d39c0989819979e019d28e7ce2c252b60aa93c7c1f544c402550": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.dodo-1.0-zh1.json",
     "original_sha256": "62d8999055bd3e4c63505e408f6d4d84f7f37d9beec967f628284430d9da0834",
@@ -1861,13 +1707,6 @@
     "id": "com.johndie.nocameraswipe",
     "version": "1.0.0"
   },
-  "007777a2988df20ae66cc8ba048d4e306fc197b89a1d28ee18a55e46003022e0": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.clockline.time-0.3.1-zh1.json",
-    "original_sha256": "1af6e6310e3f04b18384045232dff5fb2ed9fa9aec106ed149013340a498b9f8",
-    "localized_sha256": "6c2bc1c2a83e71b1804af1feb0a3627541dbb7d6ecf6a25cdaa32bf8bcbe1d3b",
-    "id": "local.clockline.time",
-    "version": "0.3.1-zh1"
-  },
   "c50a6926f4207f232bab36514592e587973af88c77203fcbdcbc0cdcf12bcb2f": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jbjfnb666.glow-1.0-zh1.json",
     "original_sha256": "0183cef212a408de5c2d8c99e22c52776dcbda2ce8cd2f1664ef61172555a9fe",
@@ -1881,13 +1720,6 @@
     "localized_sha256": "6868b04a73ae1e6d1dd7fd6bc343ad05211978f640d558f28d3e9355cadb8597",
     "id": "com.jxyytf.slidetounlock",
     "version": "1.1"
-  },
-  "23a668b596e8bf5a9332eadce91a5c77d2b946884a7f32a87fd878de6cee55d8": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.waves-0.1.0-zh1.json",
-    "original_sha256": "58319ae0560bea4fc692def69aa55d769456f276902080ca3296abcd75005b86",
-    "localized_sha256": "6403ce95f2f5a62f6a856444a916483a27340d2a9215acfe249c7aeb35e33ba8",
-    "id": "dev.0ruka.waves",
-    "version": "0.1.0-zh1"
   },
   "9a0ef35ba477fed3b918d838a5505190700f234adfae338eda1a78c9755ac976": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.velvet-0.1-zh1.json",
@@ -1945,13 +1777,6 @@
     "id": "com.jbjfnb666.autounlockx",
     "version": "1.0-zh1"
   },
-  "7caefe8ebd5cf50d637ffacd228f7877821c773cfd116b942286e85a8c4c2173": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.driftclips-1.0.1-zh1.json",
-    "original_sha256": "f74fe3ded9b7da0daad2f2ab91a5b27bf19f09011c868cf19606193a65912aab",
-    "localized_sha256": "26ffcade3ec804c4a721fd3ca03535281366b19b1f93a7089172685d8566c81c",
-    "id": "io.github.justaiden9.driftclips",
-    "version": "1.0.1-zh1"
-  },
   "aa7c568f9817365bc5f5a9c55a738a779034668e930120cf543c47f253bab320": {
     "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.34306.videolockscreen-1.8.json",
     "original_sha256": "1b6667a5d65b222f8c3215b8acfabc9e44064ea308698a7c4911d179fbb336e3",
@@ -1973,13 +1798,6 @@
     "id": "com.jbjfnb666.events",
     "version": "1.0-zh1"
   },
-  "015cc1a8947a40fef0c1ad0cc45da4f00d35e546336169518a6d7f466d5dc73b": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.edgy-0.1.0-zh1.json",
-    "original_sha256": "aab8c3af3842d220397ffb6fd5670ee42d7468ba6bfaeafc72eeaf89d240344a",
-    "localized_sha256": "cbb34a50cc1546a45d94fce76bea33e160edcb4903a4b6d0df716de9586ec893",
-    "id": "dev.0ruka.edgy",
-    "version": "0.1.0-zh1"
-  },
   "057ac3ce14fcd44474c65d88749040409133527d6c42fd34799fbc937df8911f": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jbjfnb666.dualclock-1.0-zh1.json",
     "original_sha256": "f4dd9aa6ac41102c38ee6374776aa2b068f56639f900eb5cfba8e57cc3889738",
@@ -2000,13 +1818,6 @@
     "localized_sha256": "da1e33f1f90f85b663fa30d590e02f77f417e3481b2d11f8d901ad5136a6e981",
     "id": "com.ginsu.analog",
     "version": "1.0-zh1"
-  },
-  "82a4ebc73060bc3da89f56045dda8fa7ce56a7d9eda1244101fa104c525d6f1e": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.dawn.display-0.2.3-zh1.json",
-    "original_sha256": "d8ac5289e2594c38857330803620b8cc35bb16cc2d18034463b91b7ad0e3e8b0",
-    "localized_sha256": "feb7120cc16618c18750c4a532ea607a01140e45c10749a629dd3261065b5f42",
-    "id": "io.github.mattisklein.dawn.display",
-    "version": "0.2.3-zh1"
   },
   "1b063c2dcb9bb8bda75fbabf61cb772e5f60980f9f0a13a09077d672952e987e": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tr3tol.flexclock.jinsb-0.1.0-zh1.json",
@@ -2064,26 +1875,12 @@
     "id": "com.xiemu.ipaddock",
     "version": "3.1"
   },
-  "fd723c1a246bd8b37e95841eb1ae2566b11aae646beb3c69641f93306c8363ac": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sidedock-1.0-zh1.json",
-    "original_sha256": "705ac0fc06738752c359bb89d73492de5291981b8507fdb9f1ff3d60ffe4cf26",
-    "localized_sha256": "31185bac3bc8420caa3737c428f68f0326656e8118a3164004929384196d394f",
-    "id": "com.custom.sidedock",
-    "version": "1.0-zh1"
-  },
   "a23a3172eb24790ad4735c411eea47845d8b668482c4dc467108f37e10d03a19": {
     "original_url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/packages/com.adnan120hz.dockfrosted-1.0.8.json",
     "original_sha256": "36c6e2ad4d5cf5f42d6874a414a7e2954680c0bc927d7b961061d4d00fc4a257",
     "localized_sha256": "4ffb20f5046d39a9278f1f38450981e237c0c9c44081e18af123d93e9dc39b45",
     "id": "com.adnan120hz.dockfrosted",
     "version": "1.0.8"
-  },
-  "9c24fb506cadefb5e320e48fa3484e83ed2579cbae120b6f7a3ae28866f2d38b": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/gohu.paddock-0.1-zh1.json",
-    "original_sha256": "e125ad046ec6f3cc024c38624a6eff428ce5d7bd6f407d16429ae546079fbf1b",
-    "localized_sha256": "cbf764b252f5286c9b8484cb67fc6e9d2ba214dfad437a80ffa880afe1f7a112",
-    "id": "gohu.paddock",
-    "version": "0.1-zh1"
   },
   "a9b112066e689ee4a4253ca98c685e91ccd5c23829446cda7d139141e0951ebe": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.solo-0.1-zh1.json",
@@ -2106,33 +1903,12 @@
     "id": "dev.0ruka.paddock",
     "version": "0.1.7"
   },
-  "298abc8638081ca1339f8d35677f8c9db395f8ef961e73639781687c5c2caac7": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.orbitdock-0.1.1-zh1.json",
-    "original_sha256": "0a2862f924c83df021409e5f3c76ac7b864293394ce9714805cd68395f31e98a",
-    "localized_sha256": "f8b1285ea3e9df84046b1dd9e904a10f0d19198367e69a9711e92157b745faed",
-    "id": "io.github.mattisklein.orbitdock",
-    "version": "0.1.1-zh1"
-  },
-  "5bba3af31131abaa512525856432d9d0cbe74b4c387d3c4cf7742fb1cb2092b2": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jzmxl.endlessdock-1.0-zh2.json",
-    "original_sha256": "ff8db904b9348bc70c6cc4325475c32180a35bf791130fc584224ced3e7993f7",
-    "localized_sha256": "f145f8ea3b5ba129862406191b377f574cc778d8e2ad23a74d93c6c305268ef1",
-    "id": "com.jzmxl.endlessdock",
-    "version": "1.0-zh2"
-  },
   "3fe44837d4c40199cb865dc1e4ae96eb58ca1197ec8e7ba0284dba01ed88408e": {
     "original_url": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.dockmotion-1.0.json",
     "original_sha256": "eed3cc32fcfee9397458e147abec3337d7a901febda96e9edf451aa1179aca78",
     "localized_sha256": "2b3cf2e5b0a3b518f5686c42e32fda0649b3aa085d761520587271b6c64cfb3a",
     "id": "com.alaaya.dockmotion",
     "version": "1.0"
-  },
-  "b8b78af45c0d3db37dcff5aaaf2d92254d7c7a223ab7f271dce9941ccacffc12": {
-    "original_url": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/packages/com.cla33ic.dockplus-1.0.1.json",
-    "original_sha256": "3040346582e01d6514bc5357192fedecfa5bb63e1971b1134311b8b27cd73dc0",
-    "localized_sha256": "c6b82ec07839130899de6d47e947fe043ced4801914af68d2cefb85291eb6bcc",
-    "id": "com.cla33ic.dockplus",
-    "version": "1.0.1"
   },
   "3afbc92c1e55f5f653859180e905ce1ab5f9c5e6f5e2f5a00764189596ae0861": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.atar13.vaon.jinsb-0.1.1-zh1.json",
@@ -2211,13 +1987,6 @@
     "id": "com.port.dockcols",
     "version": "1.2-zh1"
   },
-  "e1c7a0557840f0d36eda4d33ea7c8a012f26e45c0f4a5e70cc2644b248b56b8f": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.killcontrol-1.0-zh1.json",
-    "original_sha256": "61259d02f0f94d17a22d362548f756bfca2fecd139eeb05aac6652ba84ec381b",
-    "localized_sha256": "d5d3fa58ed29c7d4bf5cb94283157b277ef18f0f77b658b7844bba71477abfef",
-    "id": "com.ginsu.killcontrol",
-    "version": "1.0-zh1"
-  },
   "a26eca9c5cf5c801850ddfcd6eed9d07cbb0ce41d805a8d14c82d2d09c03bf80": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jbjfnb666.vaon-1.0-zh1.json",
     "original_sha256": "4a9786c032686762111a742e4d4696881075980f9119582bcffbe3b921764d05",
@@ -2281,13 +2050,6 @@
     "id": "com.urzex.controlcenter18",
     "version": "2.0.0-zh1"
   },
-  "776a326765acc303f04a93345925191f42c3d14a5f59f0c5fafe52848e677937": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.lxrenz.legacycc-1.7-zh1.json",
-    "original_sha256": "b47abb46f4bb66865b95f2c1b238465dd94b9c88bde8ffc6e7ca5ddf7ea541a0",
-    "localized_sha256": "d268f922df6b634b410ba15cb55fa8739f56e8ddfbf9ed020d887e5be9ccc0ba",
-    "id": "com.lxrenz.legacycc",
-    "version": "1.7-zh1"
-  },
   "1f86976b0935d33bf9789e3782e9dd00a430c69a6164aa7b82376890bfa74729": {
     "original_url": "https://nexiumdevv.github.io/nexium-repo/com.nexium.cchud-1.3.0.json",
     "original_sha256": "8e6463994cf7c1996649a1d2c6db110ddb5ad6b63e9c62a89783eb5b7c0b267c",
@@ -2309,26 +2071,12 @@
     "id": "com.adnan120hz.ccblurrestore",
     "version": "1.6.5"
   },
-  "a405a189af24b35ac997b9e3784c5f8b3441bff4cd9b3512296e03b31d19e79e": {
-    "original_url": "https://repo.ya-ebal.mom/jinsb/packages/local.lineageqs-0.3.json",
-    "original_sha256": "16f8a621d95fc8f8a9ba41168725ba97f4cf168c792f9d30454431fd9eb2ae9c",
-    "localized_sha256": "88fa48b21cbe9edc49a9b6ac1e855078ff98568a632ea8580d50808395501c86",
-    "id": "local.lineageqs",
-    "version": "0.3"
-  },
   "8d3ccf9d0d1ca2572d8616b1e610025c799ec679ef8c91371d025edbc33b0173": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.ccenhancer-1.0-zh1.json",
     "original_sha256": "b1dff2840cebf4677c54e26f7ae8937a5ad5a8cf04560ecd9d7c54cf22d839b4",
     "localized_sha256": "ce9ee0dfe78cbc8dc0576c44fe593ee330ad46ba901b98952ddb64e86383c106",
     "id": "com.houdini27.ccenhancer",
     "version": "1.0-zh1"
-  },
-  "f30ba2a21f6e73758e2dbf0a2ec30825d791f89cd17a7c109466f78832e519ca": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.urzex.classiccc16-1.0.2-zh1.json",
-    "original_sha256": "2c05b4f75de29c430c32f2e6ea0e94bc2f90f022637aadf22d2c8c99e2b3c752",
-    "localized_sha256": "445886f9fba13cccf1f86b4edcd4ad72daa3aac8c194cd83356880459aff9f29",
-    "id": "com.urzex.classiccc16",
-    "version": "1.0.2-zh1"
   },
   "9a7020cb4fc2f6ccd56b71b67b4a49da81d92b49b619862b6250aa393eede3b5": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.houdini27.jadecc-0.2-zh1.json",
@@ -2350,13 +2098,6 @@
     "localized_sha256": "2286cc94bbc25c1470586e1710540f6e0d53d9397f9cf7d1c39e2aba910a2f9b",
     "id": "com.yaryk007.dynamicstage",
     "version": "1.0-zh1"
-  },
-  "f592e69902c890fcaf3ed56b8e02c9fc1157330ab528a5a3e8ee70dac700fb13": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.urzex.splitscreen-2.0.3-zh1.json",
-    "original_sha256": "20f07767f729b0446eee732939c09397d591b92ebe18c66a109fd8f71c7fef18",
-    "localized_sha256": "c3032285bd902127fd48d04806d91f94a857985ccf3a33a8a1c53d23b6f9c164",
-    "id": "com.urzex.splitscreen",
-    "version": "2.0.3-zh1"
   },
   "8ccacbf7ccba1c3958e108130c40359872f3974f02b9551a535eebda565ad5d6": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tian.doubletaplock-1.0.3.json",
@@ -2393,13 +2134,6 @@
     "id": "io.github.jangcuber.jinsb.knockcontrol",
     "version": "0.1.0-zh2"
   },
-  "822c06ad88a9ef84e9dbb01b299beaa73491f23dcfeb14c1c1d6f2ce60ccef2c": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.skipbuttons-0.1.0-zh1.json",
-    "original_sha256": "200a15ca822ffb6534f8c0d22450aff2c9ee27349bc0f3841aa25f362eb16019",
-    "localized_sha256": "5bef4d7662f2fb4879d6c5a085b69a3259f6d3651877f79166405788151c8094",
-    "id": "dev.0ruka.skipbuttons",
-    "version": "0.1.0-zh1"
-  },
   "7ab08c07ecca178a82856a627065011c183ceb246683d8b1f3ab079d158d0397": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.johnherry.cameraclick-1.3-zh1.json",
     "original_sha256": "1f4e21caf6222632e0b661a424b3742f7fcf4d9466b9175c1c8af84242f9a7bb",
@@ -2435,26 +2169,12 @@
     "id": "com.ginsu.androbar",
     "version": "1.0-zh1"
   },
-  "fe46ca51b40788044a15f419affe9e660c7af1d365aae8b083d51b5321c121a4": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tweakhay.chatheads-1.8.7.json",
-    "original_sha256": "ba585659f9879ecf14f95930ee109f62d106053b0e63054fde49548b745e52ae",
-    "localized_sha256": "9b3d52cc2115914390803fe9ea779be69f5717a255ab19a4694014e18b7522b5",
-    "id": "com.tweakhay.chatheads",
-    "version": "1.8.7"
-  },
   "12f6f317155f92bbd2bb5388e86be30dc37b07ce4ffb556aa314623ce6ce6b95": {
     "original_url": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.milkywaypro-1.2.json",
     "original_sha256": "3cb029773a593daf1f2ef9af62ab9ff9528303656f6d34bc2fc52737b0c963fd",
     "localized_sha256": "d7b9ecd10d9f1e8648d84b6a6e6c74158bffd75d27dfad94ed43f7a8c694bbca",
     "id": "com.alaaya.milkywaypro",
     "version": "1.2"
-  },
-  "d61212573e2fc38d7b273b20291b373af50f2bd4bf345603b1eb533a8b652e89": {
-    "original_url": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.switcherstyle-1.3.json",
-    "original_sha256": "92d3935043957bc1a146027e17ecb32109ddbd24448309d2e22c8c022077c25d",
-    "localized_sha256": "73da367fb1d108aeebccf68a38315c2a97d86ebddbbf448740c2966fb4091c4f",
-    "id": "com.alaaya.switcherstyle",
-    "version": "1.3"
   },
   "4e538bce86750bbdfc037bbc00fdd0623d7643977a7605171383693ff5770832": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.cyanide.appswitchergrid-1.0.0.json",
@@ -2526,26 +2246,12 @@
     "id": "com.myname.duounfold",
     "version": "1.0.0-zh1"
   },
-  "0ac46f831a10ded20a314878d2bdfd9c56d7372c93578d4b17c8b30a248851d9": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.charge-0.1.0-zh1.json",
-    "original_sha256": "cc8c0bc28fab3d8e2cb4277bcbd688fb77274e1188f868ede11376b79852ef7e",
-    "localized_sha256": "3feb8430891f90ebf4e336d4f0e851e6434bbf66244c8cc95fa5264f99af07e2",
-    "id": "dev.0ruka.charge",
-    "version": "0.1.0-zh1"
-  },
   "fc1535631f9bcdcfc40fc0e9cce2e226c6e7a988b9b70e619acf789f5582bce9": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.vex.popoutbezel-2.4.0-zh1.json",
     "original_sha256": "7442f54566c6e17d75b091171323ae4f22a0c1d92977877962eff76c9e1b8302",
     "localized_sha256": "a823f2899c8425b49d20f77ae10dee1ac0b5fec9322ab4da533a4ddb8a87f8fd",
     "id": "com.vex.popoutbezel",
     "version": "2.4.0-zh1"
-  },
-  "bc6964a729151abfcf7baf9efe1f4bbfaae9f959e96b4c604f3279f962bf8c72": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.flurry-0.1.0-zh1.json",
-    "original_sha256": "2bf9db0b37c9e7a5948ca77a26ad7768bba7772ca48b0bf64e75e3da6d93e509",
-    "localized_sha256": "6f3c17783b55d7a3d197a8948915f0d4e9ac6295d8247dbbde02389f42c25e02",
-    "id": "dev.0ruka.flurry",
-    "version": "0.1.0-zh1"
   },
   "7bb6ba9975ba68cabc0567f65c3da1957e960a976d8d9793b185c75b6f8e34d6": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.alpine.springboard.prototype-0.2.0-zh1.json",
@@ -2575,20 +2281,6 @@
     "id": "com.houdini27.springmotion",
     "version": "1.0-zh1"
   },
-  "3ae48ef21728b70d5fbd7896682f5fd418c0ceae4c92d81ad5d7dcdd830ecb5b": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.chroma-0.1.2.json",
-    "original_sha256": "eb6749ee64464c0262e2d972c79994074687f543feca396201fe94613569a2a8",
-    "localized_sha256": "4be9c984a8c23425e4ccf42a27ecffaf33ebadc5286153c3a37746a744ec7ed5",
-    "id": "dev.0ruka.chroma",
-    "version": "0.1.2"
-  },
-  "061015834e69f79629e97589db6645c5e03d82870b8e3b29946401dc20fac967": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.nopaste-1.0.0.json",
-    "original_sha256": "29b3aa211a8ae0af87a6991121bfe7edef661d662772ff3da37b04d7e14747d1",
-    "localized_sha256": "f426341ac314e40a95d04cad44dd2901f0092a1f240cee5f2ca025febbf4e44a",
-    "id": "com.ajie.nopaste",
-    "version": "1.0.0"
-  },
   "9733a3bfd9967fe09a45a1bef21c3d43d144b82c200bfb5b2253fc7d024a1d96": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jbjfnb666.blankicons-1.0-zh1.json",
     "original_sha256": "3e741c3e012cdb59fc6c75badcd547547c6e9016a2bd88684c724c915a2f819f",
@@ -2603,33 +2295,12 @@
     "id": "com.ug404.ugfloat",
     "version": "0.5.0-zh1"
   },
-  "88429620d507dcfa20d4e96039d48e246b191a458392862e5cc6a9e9344c156d": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/screen-cat-1.5.0-zh1.json",
-    "original_sha256": "de203bbd7f2319db65ec7dcb8a19c99576a1314fc1a47b42a28ee89ea755fc20",
-    "localized_sha256": "ca59813ff9e3bfc1e04047a557def6ad61da876c624c3fa53f1f4992379aba40",
-    "id": "screen-cat",
-    "version": "1.5.0-zh1"
-  },
-  "1429e7e7d60dd945c1e037a3cd34b7a19838a945db965f39ad37ab05b8ab0a26": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.goose-0.1.0-zh1.json",
-    "original_sha256": "5a0a4bb8bfd34250af634e7492b97a42d73e17487187e005d9ca124a33b83a7e",
-    "localized_sha256": "370a64eafd1108cfa1cd834e65ca3e1e32d078aa5d1f06cc84b3501abbf966f2",
-    "id": "dev.0ruka.goose",
-    "version": "0.1.0-zh1"
-  },
   "1c51d72034de3867f1accfd0a553e1f7a68563acc011d2c88818c3753c1f0681": {
     "original_url": "https://repo.ya-ebal.mom/jinsb/packages/local.snowrain-0.2.json",
     "original_sha256": "bc1a0e0ec0950d9e2663fbc7113bbe88f136da54ec923855ef4ac23c07bb1a4a",
     "localized_sha256": "228b08046ccf456f88c3dc8abd517f7982173d1697102fa1fdee08114102d5f7",
     "id": "local.snowrain",
     "version": "0.2"
-  },
-  "661c8d23916a27f19dee7dd78e7407d1341406c96d320231fa93280834c1856f": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.live2dpet-0.4.2-zh1.json",
-    "original_sha256": "f667e298f0ce2e21ece49c50e95490bcaf55f1b8c752ba3c6adf743994c28a81",
-    "localized_sha256": "694337c46e2721857e811f90973a7103e777319a6c7ad8a6c8bd6e68f2442630",
-    "id": "com.ting.live2dpet",
-    "version": "0.4.2-zh1"
   },
   "bd3d103af8e71e2d14770580df51471f07d4892967f12cf2ae602baad99a07df": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.yu.desktoppet-1.2.json",
@@ -2666,13 +2337,6 @@
     "id": "com.ajie.global120hz",
     "version": "1.0-zh1"
   },
-  "3fa7f5a0eb474b54f3121e690f3835cfacc9906110c11305d995bcad1c44fbb5": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.appdata-zh-1.2.7-zh1.json",
-    "original_sha256": "d01688e378f5a6d6eb7e9499d51e3d12d8cfd29e71cdb674ffd850f98b5c0061",
-    "localized_sha256": "4b4248cae668968d4ba0c71f76e4cc79ec326ff856af29d39708c55c113709fd",
-    "id": "com.ting.appdata-zh",
-    "version": "1.2.7-zh1"
-  },
   "15a5d1aa3cf721961e87b4307b7ae7ab0bc234527bb634e082a10bb79d45bee7": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.yaryk007.tweakinstaller-1.1-zh1.json",
     "original_sha256": "4d45bade50fbd98e2e40dc2cb7befde08833710f3dfefa6a6fc1a30c5da1e04b",
@@ -2680,26 +2344,12 @@
     "id": "com.yaryk007.tweakinstaller",
     "version": "1.1-zh1"
   },
-  "8f76f67c45c2a3b66c175c1b73e72e8c07ddb4432efc2a98f7a5f1f06e014a63": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/br.tweak.nobetabanner-1.4-zh1.json",
-    "original_sha256": "1f9f39348037f757135902ee5b9048b4856b9c6844c317cb79a63ca5031e2c7e",
-    "localized_sha256": "02340c84ad6962ea095c3431579c338c3d7c003013c69ae80b1ae1dda5eb357e",
-    "id": "br.tweak.nobetabanner",
-    "version": "1.4-zh1"
-  },
   "9f1f3190ce5721aebfce6dd81ff128fccbd234429fa11263f62b0830cb788eab": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/eu.midkin.smartvolumecontrol3.jinsb-0.1.0-zh1.json",
     "original_sha256": "534f2774e4ff3e939802c4a9608076c0efcaa6daf17de929d036c7bec4c53a03",
     "localized_sha256": "424508a830c233705f8c58f0941001b687f1dd3caf0823f68b4a34eabfdfc0c8",
     "id": "eu.midkin.smartvolumecontrol3.jinsb",
     "version": "0.1.0-zh1"
-  },
-  "8bdb1ffe0ff251a4bf878f3a94934929fb07d0929d3f857a2b223c14291b4713": {
-    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.edgeglow-1.0.json",
-    "original_sha256": "6d5f823cb3b29d46a5795c17c08ed22d58d8fcec94ad6c12b9a31f2e3c66aba8",
-    "localized_sha256": "912105c6bba720d2bf6c43af29ed69837e530661380ec5d77c5ff6329eace27e",
-    "id": "com.jxyytf.edgeglow",
-    "version": "1.0"
   },
   "b641c5397103f9a1b0c96bda1f2d848cbadb553e2cd55a2be13af1fd1c420121": {
     "original_url": "https://repo.ya-ebal.mom/jinsb/packages/local.glassisland-0.8.json",
@@ -2743,26 +2393,12 @@
     "id": "local.ipaddock",
     "version": "0.3"
   },
-  "5863c28aa04526403647d56c5396ca1676be854abadf41e03f1a596f17e09fbd": {
-    "original_url": "https://repo.ya-ebal.mom/jinsb/packages/local.islandglow-0.2.json",
-    "original_sha256": "974e6ef5c6c88bfd0a48e62cd28e5b1d190d1112e84c2debe064a1908da979f3",
-    "localized_sha256": "e3bb2b4d19d6447988f85171d6a4803227172d7514dad9d3f032d8c61393adab",
-    "id": "local.islandglow",
-    "version": "0.2"
-  },
   "36ac89f3d76519e8ce65845a43ede892170630a16f20b621ad8ef5595a28ff67": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.shef.extdisplay-0.7-zh1.json",
     "original_sha256": "b1e0314387c088104116493f15492ae749512633fd89f467c58b326c0ef1a6a1",
     "localized_sha256": "56097895ed6da80683ed261e1a226fd650e51a5993946041e0f22070b88b97f3",
     "id": "com.shef.extdisplay",
     "version": "0.7-zh1"
-  },
-  "5be4b0d979315c5594403c83b92aa2c45d359b808ae4fdc22343650a1ca81108": {
-    "original_url": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/packages/com.nightvibes33.noisland-1.0.5.json",
-    "original_sha256": "dba01b42eaec3a7a87630cb455c515c7ddea460340d0fa4b19a5b0b18ddeb707",
-    "localized_sha256": "1d5f6c0e9169134a83b40af7cfc2ca2d4b6e4a5df124415445271a2c53705a56",
-    "id": "com.nightvibes33.noisland",
-    "version": "1.0.5"
   },
   "4cd8589c3db465357c3728cfed002681a9344743c32e5d1e46a387123fe2d209": {
     "original_url": "https://jond-ie.github.io/jinsb-repo/packages/com.johndie.pulloverpro-1.1.2.json",
@@ -2806,13 +2442,6 @@
     "id": "com.martinn000.rotationlockfix",
     "version": "1.0.0-zh1"
   },
-  "0182073a79142164608e15b2aff2e5ce54cc9277e06ec886d1f9f68ac12739f5": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiemu.homebar-1.1.8.json",
-    "original_sha256": "0ff903e9fee680aa83a5d921355c57d161f1178b2a65134b8c9954e552112617",
-    "localized_sha256": "13566b24a1259d5fc435856069b3c6388cd2d1145efab7d8e15049b4aeb40ec8",
-    "id": "com.xiemu.homebar",
-    "version": "1.1.8"
-  },
   "9dc645d3b39dbb2aaf94a4105d4a776f04be7cf6f561904adb88d5eae62ba977": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jbjfnb666.ersatz-1.0-zh1.json",
     "original_sha256": "2e9e1f1a494e9fb123718251572d495f7d9167034d7cc5b55b7084bc41a3c61f",
@@ -2840,13 +2469,6 @@
     "localized_sha256": "ef07db7a362665f5a3b651d408899d761f1ad0a7b514b0ee3fb811358bb4c1d5",
     "id": "com.jbjfnb666.yourdismissed",
     "version": "1.0-zh1"
-  },
-  "bebad3438db66c896bc59f55322461d33fac9ce4cf4dc33791babede29b0b8d7": {
-    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.appinfo-0.2.1-zh1.json",
-    "original_sha256": "080c8bd7fd803d07d5eaa1dde7460b4d8bcd7a7c9fbb7df4325a981d42fa929d",
-    "localized_sha256": "825e2a0e1d4f51435ee9ff8528344502e7d262c38a26e4b44c2ac486f22c4c25",
-    "id": "io.github.mattisklein.appinfo",
-    "version": "0.2.1-zh1"
   },
   "248b4fdc35eadff0f994a307a7f597860dc1b7e6e654824364fd5d55b7a08ea8": {
     "original_url": "https://jond-ie.github.io/jinsb-repo/packages/com.johndie.triggrlite-1.0.6.json",
@@ -2897,13 +2519,6 @@
     "id": "com.blueskycrb.appdata",
     "version": "1.1-zh2"
   },
-  "e7616a3a6e3b8cc563d5b77dc433034b6383485ba402f51c7dd3e679aad47525": {
-    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.zeppelin-1.1.json",
-    "original_sha256": "43e562789183700422a2c1bf282c82b22c0f71decd36fac15f4daa56761501ce",
-    "localized_sha256": "b7b2631aec27264ed408831195560f45899b90b80e0dd513834d6150c550be4e",
-    "id": "com.jxyytf.zeppelin",
-    "version": "1.1"
-  },
   "40f4c828c9e690f417140af3970f62df9e34c9f9960a3b8063462a169735d92c": {
     "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.port.force120-1.0-zh1.json",
     "original_sha256": "d0c36748e499014d28eb94176706f8f3a9cba29e967926bfa0e57273466d26c2",
@@ -2946,27 +2561,6 @@
     "id": "com.adnan120hz.notificationfrosted",
     "version": "1.0.2"
   },
-  "e4bb56e705cae06bde1fd7313e4c2cc189f4d6aebbffb54b7daa43e5f4fc84ee": {
-    "original_url": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/packages/com.nightvibes33.appdata-1.2.7.json",
-    "original_sha256": "58d696d0ac5725c423a898321ca6e22e084dbde573b930bbcaa28b49fb1efec0",
-    "localized_sha256": "791fd2245b78b05d1f64fa3ab47815ab81d03b0264ac6272b554dd0a5d790bb2",
-    "id": "com.nightvibes33.appdata",
-    "version": "1.2.7"
-  },
-  "ae7bfcbe2bf99b40c222393835bc1bdd5d233e545f20bdbdbfd13cbeb428bfed": {
-    "original_url": "https://jinsb.killed.wtf/packages/reynard-default-1.1.2.json",
-    "original_sha256": "57e52ab42cebdfb9057f69507c77ba68a6a715b37020c5a6326fcc9ed2264a8c",
-    "localized_sha256": "6f446cf38db3d0899f0318d8d07544d345a92f53e3da04f137f7017b5068b012",
-    "id": "reynard-default",
-    "version": "1.1.2"
-  },
-  "9d7fd417c86fac530dc74190bb36b871e079d9ad4c1ce3bf7be743faf346b45b": {
-    "original_url": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/packages/com.nightvibes33.cranelite-1.0.13.json",
-    "original_sha256": "a50e951848df75484e1e38c2c004f29d36e9da5c350bb64c7dc7b71500491b88",
-    "localized_sha256": "f744586c47b1d846856b4c16a4bee584540b82eb84e1aca2843f303a257d7c13",
-    "id": "com.nightvibes33.cranelite",
-    "version": "1.0.13"
-  },
   "c3ea70dfa17c2f024a018f517afdb77bfaf27ccf01cc731bd9596b6661a2778b": {
     "original_url": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/packages/io.github.elixss.cameraclick-1.0.json",
     "original_sha256": "c73cb78a7bc855c27b3ba5d0bd1b673ee9e2a286ae9b9d52c244c728e2e955df",
@@ -3002,18 +2596,802 @@
     "id": "com.local.islandbreath",
     "version": "2.6"
   },
-  "b6ef154d6264892159d1184991bec6125c1ad2757152a1b84f0f68a251e0e300": {
-    "original_url": "https://nezumi0627.github.io/nezu-tweaks/packages/dev.nezumi.musichud-0.1.14.json",
-    "original_sha256": "837482a073e6b8e6c7db1da273aefd8e23f6496c0ba6d1c9891d916746b0f9c6",
-    "localized_sha256": "f75280348ef23db33f25d259e86d3315bf8d5752a4c1c23cd1fe6b9ea16a9e73",
-    "id": "dev.nezumi.musichud",
-    "version": "0.1.14"
+  "c328caae8f8bed8b06dc54f379b69848e356bb2e7a42b85d734ac435c38a67ec": {
+    "original_url": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.instaauto-1.0.0.json",
+    "original_sha256": "e5192fae74ab57bb6386e8c96a29e8b289b761a1dd69203d563dcb05964833e7",
+    "localized_sha256": "7c10c43bc23145d632aef0248cc42809e6c52c92409a7fbf33c2b5669f1e3ab8",
+    "id": "com.alaaya.instaauto",
+    "version": "1.0.0"
   },
-  "128b260ecade1bdb2e12dbd50fc779331b22dfad731d2f5438f8819232f650ad": {
-    "original_url": "https://nezumi0627.github.io/nezu-tweaks/packages/dev.nezumi.podshud-0.1.15.json",
-    "original_sha256": "5c380636e037aca6ff2d596455de99df7fe264bdf6f3640c823e57cb32ac2414",
-    "localized_sha256": "83886270725565129282ebb8fba51fc30c3a2a349a456f3b37d52906985cf8f7",
+  "6cb421e0b6c873c80e45f105aaf78bb1bac03bb4da191b7f2866fce774ce085f": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.qimaolite-1.5.11-zh1.json",
+    "original_sha256": "6f549c185b87008fdb7f4ff0d96c45a121b4b2504dd3432339205a967ffb967c",
+    "localized_sha256": "6d0423d38d52dcf222b9fc1a1696de1bd4805be59bcee922055eb82c2d8be4d1",
+    "id": "com.jq.qimaolite",
+    "version": "1.5.11-zh1"
+  },
+  "efbe4ade0105c9ff022ec8ddfa23a486eccbb45add246cf996f137221cad3f29": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jq.fanqielite-1.6-zh1.json",
+    "original_sha256": "be1c50dc9ba88695e00c223540b5047a127f92e82187ddaab1651ad66030fa94",
+    "localized_sha256": "18a8b2cf6e8ffe001ef826c8c02d4d573efb9fc73022bfe732493b2cb17f107e",
+    "id": "com.jq.fanqielite",
+    "version": "1.6-zh1"
+  },
+  "5b90402bf555f4072a16d5dce64fc765fc3ce959d0b217ded01f901c15ecf213": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.bytevalley.spotify.lyrics-0.0.7-js.9.json",
+    "original_sha256": "9cc9dea1d608857fbbaa6977c3161ced830a4bc3d48093b011bdc948ba85646f",
+    "localized_sha256": "77badca461f51d4ab8bfa0b885642105dfff8a48c6cd69e57856dff15bd3f3b3",
+    "id": "com.bytevalley.spotify.lyrics",
+    "version": "0.0.7-js.9"
+  },
+  "455ec7663e0bb916ee3a4841c8eadef5633897f3b7e731c806b7964341f2cbc2": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.boshao.wechatlite-1.0.json",
+    "original_sha256": "3ad47af8f657bfa591f5ffa0a9a3a0ec28f28ebde6dc8ead27b16c6d38162030",
+    "localized_sha256": "696fa95d0ab2d8a2d2e6bad1dee05ffb58a99ba2347ff0e9d8efb4ecdcfd4f50",
+    "id": "com.boshao.wechatlite",
+    "version": "1.0"
+  },
+  "02daa6f1ceaa01c0d34f2f90639dfe52719c0cf76c5cc58421a9cefefb4c5631": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.hann.cask.settings-1.0-zh1.json",
+    "original_sha256": "ad88c67a9be7507f2b271f816ed4b98891254b7a822836ec9f6f506d2d4705b0",
+    "localized_sha256": "899f695d44ada0bd5a24634858f9661c81634a19ad5765067485b77b171085a6",
+    "id": "com.hann.cask.settings",
+    "version": "1.0-zh1"
+  },
+  "90464f7417e26af478a49f64b8d0885a7f178346d14293a003ab5f54cf7b73fc": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.cask3.shortcuts-1.0.6.json",
+    "original_sha256": "2d65b7160509f188f442e9ee8ddbbd8aa912aff5749148e77466a51fefcc4c23",
+    "localized_sha256": "fb7dd64d5942d5e08fb0e2041dce693591ec5590a6c6d08b21dd1ef4dc1bf6b3",
+    "id": "com.ajie.cask3.shortcuts",
+    "version": "1.0.6"
+  },
+  "e5430933e4a35f26fc39c723d6b3bcd5f89c2d34f280267385333407d6e4030f": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.islandlyrics-0.74.0.json",
+    "original_sha256": "2ffb9767a8be5e4860a3f68de3b3688c10a0c65368f6f81ae8d5c7ded30cd6bb",
+    "localized_sha256": "49561f1c02bcb9c96eedff2e7f296ca86a6010ba53a68d325c961e2a98c6a544",
+    "id": "my.source.islandlyrics",
+    "version": "0.74.0"
+  },
+  "b57dae0f24bbeeebf6779a53ce64441b1379a94aca81674dbd73796e704d342f": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/my.source.qqmusiclyrics-0.5.0.json",
+    "original_sha256": "7f8a43eeaa828131522d16c40482d00c743131eaf2f577884ebcd1a635343635",
+    "localized_sha256": "d16db2b228410ddec604de29f4d70956f39d55966ba9259bb0d180474eb1f687",
+    "id": "my.source.qqmusiclyrics",
+    "version": "0.5.0"
+  },
+  "ec96551aa507834155efef85e725982130a1968c998f16880364f2c11e8fc231": {
+    "original_url": "https://repo.rin.pink/jinsb/packages/pink.rin.batterygif-1.0.3.json",
+    "original_sha256": "6d70a9d6b35d1cff72f71910e059c532e73423a7cb64f7f8f01000f9e12435cc",
+    "localized_sha256": "f2d16c6f3b6088156a3ccf469d607388bd89c2151093a1b4e423836229d9e18e",
+    "id": "pink.rin.batterygif",
+    "version": "1.0.3"
+  },
+  "ee8225064b11217e53f40e14d07520bc03e839bc91cd95497e4f5c6f5e9743b5": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.carriername-1.0.json",
+    "original_sha256": "d21d6f22cb391fb90d14cde66753df2517e7280551a8ae40c9b82ecfd01943db",
+    "localized_sha256": "163f53bc18d805666ee25e63ce7e6cfc514c32a6c018dafa48aa7f8048fffbe4",
+    "id": "com.jxyytf.carriername",
+    "version": "1.0"
+  },
+  "0ac64fe96f5ccecdfcec33988f90343db955c9c0da618df8393cad4d4122cdd5": {
+    "original_url": "https://jinsb.killed.wtf/packages/com.jinsb.carrieroverride-1.0.2.json",
+    "original_sha256": "a5a1ab14ab9dd077f25062910dc936e51714e6baeab95d26e544fcaa9a968806",
+    "localized_sha256": "6cba02525b319e37fefc4ae924ff175884baf78ca8766a1d6218a4259eabb0a0",
+    "id": "com.jinsb.carrieroverride",
+    "version": "1.0.2"
+  },
+  "86fb63a37a5815daa1f3eb138a2ae3743ccdfa711d133fc7b987d1f4afca94f5": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.bvn.jinsb.batterydetails-1.0.1-zh2.json",
+    "original_sha256": "359c683eed6baf5cf7cb7cb9ce476def31786b486dc9bb236e00d1a1e5ec66de",
+    "localized_sha256": "cc64353616736c121d7ec5aacf1951c44132c65155dd586b70d4812b2e30c343",
+    "id": "com.bvn.jinsb.batterydetails",
+    "version": "1.0.1-zh2"
+  },
+  "8c120fa7a8545e50c0d76320846a520fa0586426afcc89092bd0d133aa0160cf": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sbsize-2.2-zh1.json",
+    "original_sha256": "70149b4234fd38c5d439c5edc52a62d738005c129b4a5ba5b017dd98347939e9",
+    "localized_sha256": "8fca0fafcf38926fb8c95bb9bee52964a1c70d5e9bebfb10a61b03c2a1d6ff46",
+    "id": "com.custom.sbsize",
+    "version": "2.2-zh1"
+  },
+  "367c7f0cb41eb4ea6f64927006d95b44f4831f7f464d0d19f7827b31fac3e2a8": {
+    "original_url": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/packages/com.nightvibes33.duo27-1.0.5.json",
+    "original_sha256": "d0ecc09361dd4aff01ea3669270356048951e94f81ca56beb8026e714d4d1f22",
+    "localized_sha256": "ba489e01d04b4a91984c6de8a90bf3a3502e506dc76197d598494a0eb357bb10",
+    "id": "com.nightvibes33.duo27",
+    "version": "1.0.5"
+  },
+  "5e397489a0c7386f31ac7526ee6f581632f73babb7703ce3c5c42565adccb6d5": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiemu.duobar-1.1.22.json",
+    "original_sha256": "6598f3f241e0db4cbe4f1a85b635d08b772f3dae82b9ec26147dd8860f37ef3a",
+    "localized_sha256": "47236ac2d7e3214ed82865b24a1df3a006ea8acf6970e38536f599b9c44c68a6",
+    "id": "com.xiemu.duobar",
+    "version": "1.1.22"
+  },
+  "74bd5d819482d72161d737a82d0e2520ddda2e967462ef605285bbcddf43f71b": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.seconds.bar-0.4.0-zh1.json",
+    "original_sha256": "3a8a223c832dda51afb1e476acb758676f51abb76a4d509fe5b01a0c08fbb51e",
+    "localized_sha256": "96663433f2a4e782e5ce32545336a591a77a95e574353188ecd4e4ddbadd6440",
+    "id": "io.github.mattisklein.seconds.bar",
+    "version": "0.4.0-zh1"
+  },
+  "0c473e40252810a54c4290871ccb22f54923aa0c8742b9a4938ff76967c9b003": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leslie.nethudplus-1.2.json",
+    "original_sha256": "f02fee5ef1477daf5cf4b681a84fe9f653cf305fff94fe70f05fc026cfaa49ce",
+    "localized_sha256": "d96a11494451dff65f3ef0a13305a6c1e0f7322f54934e15934f2a42c4906f0f",
+    "id": "com.leslie.nethudplus",
+    "version": "1.2"
+  },
+  "06d5cfbce018f37a8e1ccb288775535106a47696b21c66796d7a5cf7761faf80": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.charlesqin7.nethudadaptive-1.0.3-zh1.json",
+    "original_sha256": "f675c5ee1c449aae0c316ccc2f4c0c980b787d26295586996791a9d1ec98615d",
+    "localized_sha256": "c7c6c231aef06b1546dcea3b126d3ae0ed85187cfeb534d80cf382b0844c0ae3",
+    "id": "com.charlesqin7.nethudadaptive",
+    "version": "1.0.3-zh1"
+  },
+  "bff39bf56c270fadb46b1fc90d1aaf02406f143b2881a5f2a4234f9fc5d8830b": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/ch.xxtou.trollspeed.jinsb-1.0.1-zh1.json",
+    "original_sha256": "347391626acbb4c64f72a752b001923a7a1c4926d07128cc8965484bfe6c7a01",
+    "localized_sha256": "c546a1556baac15c30c17c27ce7edea6736f97d1e36e1af787bc62932cc88bb5",
+    "id": "ch.xxtou.trollspeed.jinsb",
+    "version": "1.0.1-zh1"
+  },
+  "4095aed0659a1b9a5df13a6593a9dedaeac537f37e6fb8a38986e0717d4fe1dd": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.charlesqin7.secondplus-1.3.0-zh1.json",
+    "original_sha256": "d1e010ed26593a6ab7c3a3c642398f6e57e5d04816010c0b82d7419e65e52387",
+    "localized_sha256": "95231b67f54bddeb9f09144b69116dcd15c01460a084e3fc58dd71b1eedf5929",
+    "id": "com.charlesqin7.secondplus",
+    "version": "1.3.0-zh1"
+  },
+  "d9536d3f3fc1d479062042cf00827c8363dc4b2a4253e5e000bba46983ff32ea": {
+    "original_url": "https://jinsb.killed.wtf/packages/gravity-1.0.46.json",
+    "original_sha256": "43af56f7ad527ab65d072da037ae9180c35c2fcfe561f61d4aad7b37e47f3a17",
+    "localized_sha256": "d347c85b9f23f80e0a53ac2d1bd4e144a67ba3b0466be951388b4615b4b44fcb",
+    "id": "gravity",
+    "version": "1.0.46"
+  },
+  "d4e8043d5895909ce11afda57ef4486ffa650fe947be9d02fcc808e742ea206e": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.drift-0.1.11.json",
+    "original_sha256": "44b06a2af75dac23dffff21f148bc80b14c175ac7f0c15a0afe97d02c9875e0d",
+    "localized_sha256": "74b237d1c3e3a53bd68a10483f80fe416043b26156a3017cdced5f0fc64e0ec5",
+    "id": "io.github.strezzy.drift",
+    "version": "0.1.11"
+  },
+  "6bb3e6bc9d6a56cafd94c3c661625999ecc7eb8071fd791aaab528aa269f9476": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.iconchanger-1.0.json",
+    "original_sha256": "fb26d207313a49eeeb159e09f19d7aaaaeccef7279eadea1b652cdb426a953a9",
+    "localized_sha256": "8d12dc9b7b1284f07ba3fdf6e6f4e909e05d98c1733b0484daec411494e53bd8",
+    "id": "com.jxyytf.iconchanger",
+    "version": "1.0"
+  },
+  "480b6a51192ee07998f66f6462da5c17ba1df09950d720e7f8baa09ca8ae7eda": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.34306.labelfade-1.0.json",
+    "original_sha256": "0e4d9d06c8edc734497b388ea212833db6723f537aecec415b1bae7d38a924e3",
+    "localized_sha256": "e04b75c408056ce802e8642879c6441b262a41b8a4ff2d3f6d6cc0dfce6a6fd8",
+    "id": "com.34306.labelfade",
+    "version": "1.0"
+  },
+  "8dfefadd6317d7e669b03883418c4b917e1f8c569aeaaab8bc7d732f14df2f7d": {
+    "original_url": "https://vityaig1.github.io/VityaRepo/repo/packages/com.vityaig1.tilcayo-2.2.json",
+    "original_sha256": "01e2f7a579cce95a7a9a8d34d83a9743e348c2179868ccb6ddaada98a06236ee",
+    "localized_sha256": "ab3f961be0defbec763539b6a01d3b9f788aa671dca6a7a078867f0e4f9fb95d",
+    "id": "com.vityaig1.tilcayo",
+    "version": "2.2"
+  },
+  "7d854351eac7904d4a0517543f116fa3ad54a48f5ddc8e05331a60efd35f9549": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.snowtweak.jinsb.snow-2.0.0-zh1.json",
+    "original_sha256": "3d88b503ea814ba04b03d32b5ade2f6731e76ca154f51e90192d7ed52a57410c",
+    "localized_sha256": "d0fa6caef81cc97f6ed3d1369ac913f1c3fe44953f63602245b77a9266d6f005",
+    "id": "com.snowtweak.jinsb.snow",
+    "version": "2.0.0-zh1"
+  },
+  "464aae22a8c92b9006b80f643861d130c413d517ccaefa0d1d7861b84c54f346": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.34306.nopagedots-1.0.json",
+    "original_sha256": "3851e26514825943881f07b80db3fdbe1c08f9390f1823ccc7ebbaa31925a738",
+    "localized_sha256": "7938e3f92e7d18c5fe52454c4944edd6d3d5d0fcb6ccb215ec181828035884eb",
+    "id": "com.34306.nopagedots",
+    "version": "1.0"
+  },
+  "649becceeeec4e9bd6e3f5e2c9d965e9ec3b6d6885b9ec9dec6ce4fc0906a38e": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.axon27-1.0.json",
+    "original_sha256": "c6f95cc7d30a90edf8ec42048033b0b88869a3a078a8d7bb3889399941ce0cd0",
+    "localized_sha256": "dbf748056607dc65456f1e4f3c23778c89fd4cc9e084d80f24f8acb23f96459d",
+    "id": "com.jxyytf.axon27",
+    "version": "1.0"
+  },
+  "f077a492151b487943ffb2c4fb6c53c740e52f41f0b4a40a95c759af249cb969": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.notifshield-1.1.0.json",
+    "original_sha256": "31d6483810211c0f7f8bec35a78cefdce2cb92b26a096d28d1942ffd8cd62d04",
+    "localized_sha256": "406e1ca58872534ca1c975c4ffc039ce4df1d79fd72f9c509c388d9a129d7281",
+    "id": "com.leguan.jinsb.notifshield",
+    "version": "1.1.0"
+  },
+  "4b1af263025a3688561a57045c8a2011e5ade88702dc1fe769fa2add1ce3287b": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.crt-0.1.0-zh1.json",
+    "original_sha256": "83a3f918bc920c7e1bbae30c63780a17c945ea2aa341316d6714a37cae506098",
+    "localized_sha256": "a27104f1a69a98e060307d0cabf24329a76561d5000eadde52cc1a68ce033060",
+    "id": "dev.0ruka.crt",
+    "version": "0.1.0-zh1"
+  },
+  "aeb0f877a6239adc563df06e74a8c9caa87a4dec5a4bfe15756c803897b7db9a": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.bloom-2.2.0-zh1.json",
+    "original_sha256": "a85fd265ef2798c5385965aa32aee872204d592780833b83825759ecffc15c41",
+    "localized_sha256": "7c8353a84d1d2ff20cef9f41279030f13676a5eabac2cb061006992114b45399",
+    "id": "io.github.justaiden9.bloom",
+    "version": "2.2.0-zh1"
+  },
+  "fbbbc4709c87b3fee553b3fce049782d656870db349c19f1ea415d4dd52232bb": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.butterflycrusader.videowallpaper-1.12-zh1.json",
+    "original_sha256": "f79fa6eb553da4c9647d72bfab629a5c236db3b797a3990d18f411f82c39b3a3",
+    "localized_sha256": "dc40562deef06001e162a9489cd5d059e6705fc7e0bd8d3d489f6196f8a00dcb",
+    "id": "com.butterflycrusader.videowallpaper",
+    "version": "1.12-zh1"
+  },
+  "58af9f46eb9726f679aab0b32600bbfc462b9a03b3fec2526e50d3567054e67b": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.drift-1.2.2-zh1.json",
+    "original_sha256": "919b936becf8aaa5e02b0010fc106da9b8eb9c5c64c2a68945e858d159dd69c2",
+    "localized_sha256": "602c2b8a477bb656801753627966dad27fc0f075beb0997d86e33f485587c4d5",
+    "id": "io.github.justaiden9.drift",
+    "version": "1.2.2-zh1"
+  },
+  "c8c6508a391a5e2b595b27c95294f852ea6bc17c5f03cc544650371ad0d9a935": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.lastlook-1.0.json",
+    "original_sha256": "00cf12728b11f1e9078a77c63fa5de73aac23b94036246b3576d12941e453aac",
+    "localized_sha256": "daad6f3c2818b55d9d5951db7b4e5374ca3af2d3366edc04c7a0027fa0de06c3",
+    "id": "com.jxyytf.lastlook",
+    "version": "1.0"
+  },
+  "34bce2321427c5b2559969af99076d3f62c19c48c789c88445ef0db754d69cdb": {
+    "original_url": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/packages/com.cla33ic.locklyrics-1.1.json",
+    "original_sha256": "635dfe56cd94fafd7ab980817835685c63671a42257207d426169b2cc37d6edd",
+    "localized_sha256": "8f0c618ba83ee0508c4e127e0d7b40d66f2cb2d63c09af358c58b88cf9eda366",
+    "id": "com.cla33ic.locklyrics",
+    "version": "1.1"
+  },
+  "10e34805064e5081136ca7f7803e0c71b3487c628cc496b41506639e0caf2653": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.lockscreen15-0.1.json",
+    "original_sha256": "bdd1862e5027ac603f0dd6b77ba2ea5dac617396732f60e2a25b3c26e313980c",
+    "localized_sha256": "c74384a72d241d547260683ed1b30879385d1eb5a9db05fe1a2d06706ae585cf",
+    "id": "local.lockscreen15",
+    "version": "0.1"
+  },
+  "2ef5377a9bd46248bdb70306e511f2ce86f7f82ef30ede5b6599477906d8e195": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.clockline.time-0.3.2-zh1.json",
+    "original_sha256": "e07ba048c863178fa92eb1c4451eb0b6a808b0efaaf25f7900103da4c931e02e",
+    "localized_sha256": "5ac1ecf066c0737ee94d301cbac4a5dfb8b692888c55bef7b1d52f37ac7e9c7c",
+    "id": "local.clockline.time",
+    "version": "0.3.2-zh1"
+  },
+  "6875a2e4e26ae31f70b37d8f5537d35334dbfbce0cdcfe737113bc93e4b227b3": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.shortlook-1.2.json",
+    "original_sha256": "d1421da234cfe5094487422f2a58e84ab422f9893c9caeaadfdcc0a606fba463",
+    "localized_sha256": "6847c9d20556afd09589fb757bf7916271afefebb6b0100a5df8e518dde999ce",
+    "id": "com.jxyytf.shortlook",
+    "version": "1.2"
+  },
+  "17994a6b0ce2936adbe6f7f0e847bfdb057820c868ca2399a42b4f4765e8b6a2": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.waves-0.1.0-zh1.json",
+    "original_sha256": "384aa46c4c45d4325e44f0dc5e496cd4c31340ebee740686625ae5713e9f0156",
+    "localized_sha256": "ce879986bf43596ba5951987315a1fbfdb9e61ccf4248c7c34fbb20b1eafd401",
+    "id": "dev.0ruka.waves",
+    "version": "0.1.0-zh1"
+  },
+  "13351761d84dc7e5afcae3ac9fb4a8e0c246b39e054c24594a6413ac21071638": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.justaiden9.driftclips-1.1.2-zh1.json",
+    "original_sha256": "82d9139d19b01a629d2793ff8680c7355969f29e313071e628299d4f60926d94",
+    "localized_sha256": "b3e03ba1a289266e60f3c3f135463c8f71d6e0802cf8202bfe31725d10b793d9",
+    "id": "io.github.justaiden9.driftclips",
+    "version": "1.1.2-zh1"
+  },
+  "05efaecd7db837455400cc4294770c379ccda92b0ddb3135058c4d2312250908": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.edgy-0.1.0-zh1.json",
+    "original_sha256": "ea1feccb4655d34af58f34131ef5a03c6e5a4e92d882b4fc31062ba65d8834b3",
+    "localized_sha256": "c4bb4db32748bd145d8af83e95f2f957d99002c35797636952b7e98cd7a05791",
+    "id": "dev.0ruka.edgy",
+    "version": "0.1.0-zh1"
+  },
+  "62514ea067b051f5fc82b1bd1c6041e7fd6f2fd73000ef207ed771ab432ceb24": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.dawn.display-0.2.3-zh1.json",
+    "original_sha256": "35cca45206cc7b8aa64aa77e1c16b81b9c892624cf36a58d29812b4ed0af4334",
+    "localized_sha256": "4448569b906f45e9e1e5271d13c1c55f3c54dfafaba3fa0f1eb6c878ea5a2a2c",
+    "id": "io.github.mattisklein.dawn.display",
+    "version": "0.2.3-zh1"
+  },
+  "5ada4b82176c456ec0ed74d622f0f61a22a3a567b1acf63c11e7ed4a160c30f2": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.custom.sidedock-2.5-zh1.json",
+    "original_sha256": "060647750d51222538fb427ec581a1ae80d055cc58278474c759f39dc45b0099",
+    "localized_sha256": "5ab72a86cd0466599b922c8cc6c1d7b9600bc4e9669e8e4912ce4c8ba5d64a1a",
+    "id": "com.custom.sidedock",
+    "version": "2.5-zh1"
+  },
+  "1786ee7170352d3b293c25fa91bdcdbe1d4d21f48de69eb7becdd9a530fa7cec": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/gohu.paddock-0.3-zh1.json",
+    "original_sha256": "6dc5249b0fd95350af05833e3a4b7d657c34cd13c8398321b5f95a87e2dd0223",
+    "localized_sha256": "0ba9c06443d53a64175eb9594db24c95511ecd081fe1a490b2ec436417ae695c",
+    "id": "gohu.paddock",
+    "version": "0.3-zh1"
+  },
+  "55aad348c3d6c87f462d47151fb0e7176a502f8a09f99d6a8e79ffe99b12acf4": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.34306.cleardock-1.0.json",
+    "original_sha256": "4054ffbd2c163dcfa69b693e638e4839adc983368ef58d8515e94a651686ba46",
+    "localized_sha256": "cd60a97592c9571c64f7467ec53e05e15ee20774cc1613cd1035afabbf63f973",
+    "id": "com.34306.cleardock",
+    "version": "1.0"
+  },
+  "65db1e96034f6f85cdb870cb09ffc1db9b3df91584ce4d60cb1da7e02ebabb51": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.orbitdock-0.1.1-zh1.json",
+    "original_sha256": "5d9dba7d63122fc337150efd4c269bb0c1c2b8eb9dea3b3e1e718a69e83e7c7f",
+    "localized_sha256": "824ee9c4762d3ae355ea5a717b9ceab4c35ac3a0171e4889df111d4dd8491484",
+    "id": "io.github.mattisklein.orbitdock",
+    "version": "0.1.1-zh1"
+  },
+  "87691215b3eefdba79d60fdc4fee5e8cbf6a4a176e707ea7df6e5e8ad4904815": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.jzmxl.endlessdock-1.0-zh2.json",
+    "original_sha256": "d96a01407623164cb403ed14c2c7ab8e35b426b73c5d8485f081cd5ac7e2b92d",
+    "localized_sha256": "1c9457c4070d4350827824b10de93a5b0142304a73d5b7413ced04ed8aeca72e",
+    "id": "com.jzmxl.endlessdock",
+    "version": "1.0-zh2"
+  },
+  "dbe85eb29cb5286b43fe95666328f037451e7a12cda69ab66cee144a0cbdf8f0": {
+    "original_url": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/packages/com.cla33ic.dockplus-1.1.json",
+    "original_sha256": "a947b37850dae90def1c1925b376805adaedbe849ee1227916a466d965ea4ffa",
+    "localized_sha256": "653846cc43d82906aec0c65a0b3376bb424b27ffa46069ddfe798dfde04dc091",
+    "id": "com.cla33ic.dockplus",
+    "version": "1.1"
+  },
+  "1962c901127bc0088eeb67a5e414ad574c3d0be01f5189f6aea6bc6d7e91bd00": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ginsu.killcontrol-2.1.0-zh1.json",
+    "original_sha256": "0480dc4478a589695ecf1298b57965a9da43e856c681e63210f2edffc3147514",
+    "localized_sha256": "67901aa2ab973e63071cea2325a96782afe0be89805c562938ce17cc9db0de2f",
+    "id": "com.ginsu.killcontrol",
+    "version": "2.1.0-zh1"
+  },
+  "358bb0c800b5086b9c07db0112daead30111190258da6f480ad10976f752a923": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.lxrenz.legacycc-3.0-zh1.json",
+    "original_sha256": "e73c89e8997098d72b43495d16c2b8e1109a3253f407aafc8a0dcd06f4a42e99",
+    "localized_sha256": "a5a84b46dd7116ea52e6a7b82a2144961d5809179c1359646721c785c6d92349",
+    "id": "com.lxrenz.legacycc",
+    "version": "3.0-zh1"
+  },
+  "013383221f41e99e59b67481f10bd624906b42fdd4e0898ddf1c8eac5f88ec54": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.lineageqs-0.4.json",
+    "original_sha256": "34adc7f81e178c7d1d48046e642e577d4c0d3d0e05f6355255821ef98bed0e33",
+    "localized_sha256": "4d0234528a464d801689202c189da560ed1e68678ababd0c37d0ea67815be7e7",
+    "id": "local.lineageqs",
+    "version": "0.4"
+  },
+  "718285bd7ef2fe7c73e8276320efaa89f2941eefa08d447a4cb86260a11d0482": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.locationtoggle-1.0.json",
+    "original_sha256": "8097375bcc5e4350e8875029ca4f4474414b7f0c64a4fec2f4b9ced5bc6a4a7e",
+    "localized_sha256": "ee1ce4e3b177d254356b0ee091d8476f4246e57ec1f800f0164bdd231ec2ab5f",
+    "id": "com.jxyytf.locationtoggle",
+    "version": "1.0"
+  },
+  "1c33626e948e55b686a589ebf6882e012503cfa37b29c7cd1cba98c74143449d": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.urzex.classiccc16-1.0.4-zh1.json",
+    "original_sha256": "228aceed57e4efeb491ff300038e94c6e0a22d18c7166bfc5ac11210f97a263c",
+    "localized_sha256": "0bf0025e823699fc9625dcc6d72e28c7f5834cb8cca01368961bb13b07f45626",
+    "id": "com.urzex.classiccc16",
+    "version": "1.0.4-zh1"
+  },
+  "706621fef1fb36fa24ef9df59cf500b7971424f8535169f9238e8174b52c2709": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgequickpanel-1.8.0.json",
+    "original_sha256": "de27e3a3524e6e9533f0997e4e101c526cacc71c0f59c26d188d3d0347a9d4f2",
+    "localized_sha256": "48f82a18fa0585c3028d7adbf064b3335c6c705e572fd21469ec1d33f9f227af",
+    "id": "com.leguan.jinsb.edgequickpanel",
+    "version": "1.8.0"
+  },
+  "b764966de19b263ba9db1527c4a4a60ea19c783f05ee583d36cc2bc57a092a38": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.urzex.splitscreen-2.0.3-zh1.json",
+    "original_sha256": "fe61ce2ceefce5aff0e2b3cc357eb6db33a0bc4a589368d46fc9c7d070108734",
+    "localized_sha256": "96f0bed7dd69d58cdaed6e1505102963d42c571ce6a8d153a988fc9eef764a0a",
+    "id": "com.urzex.splitscreen",
+    "version": "2.0.3-zh1"
+  },
+  "866d10ec0393ea50b00be8b8eddd33f2d7d445d8552c79ac47901fbe949e9be0": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.vityaig1.backdrop-1.0.json",
+    "original_sha256": "da61839b9f576a464e77ee416d96e3192c6e5c2b78d3e3c2cc99fdce79015c59",
+    "localized_sha256": "57299cac219636c2ab6d09330921b43b931c7388355fe8d4af89e3b01f706fcf",
+    "id": "com.vityaig1.backdrop",
+    "version": "1.0"
+  },
+  "92af5bd937684a6a59806d4947269b63be0a616d47981a8a97e50a0f509cbc20": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.leguan.jinsb.edgemusic-1.4.1.json",
+    "original_sha256": "da41c0ebf94dd7c059240f40330837872ea46b5f0258a6952cde99e5d483fd5f",
+    "localized_sha256": "2ea8c6de892af7ccaeb50e0aae826b210b10fa021ef31ee02d71fb0943cb6357",
+    "id": "com.leguan.jinsb.edgemusic",
+    "version": "1.4.1"
+  },
+  "0ecf2201a5cebc158a9b3a4cd7cf9ab5d0c4d31b41854a5f6f16765e19c56928": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.skipbuttons-0.1.0-zh1.json",
+    "original_sha256": "abc1c7c42c384e49cc6bdafdfdb49d458addd191bc22131194e89e0bf1741e04",
+    "localized_sha256": "f1bd22f0b8a131a1b9695d8c51249c55cd95d86ffbf6ff4e715243f29d2eb902",
+    "id": "dev.0ruka.skipbuttons",
+    "version": "0.1.0-zh1"
+  },
+  "0d66687a66d1d844e48528a05693b37c9d8ad30a993a714cf7fef26220ee6d49": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.tweakhay.chatheads-1.8.20.json",
+    "original_sha256": "df74e517ab83fb38398885e2c5b5eceb5534e42d189e2dcbe81f8352cb2cc88a",
+    "localized_sha256": "ff3f9ee98406a2b51c22ec54c370e3d5a9d02782918f48bf93ccfae41a289c20",
+    "id": "com.tweakhay.chatheads",
+    "version": "1.8.20"
+  },
+  "e513b5061aafe67f098dd7ca9e283a36b1b7e495a8c81d52ea7e55d8694f6c38": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.charge-0.1.0-zh1.json",
+    "original_sha256": "130dae6337020c4cd72b513ec3ba57b9684399aec6bf7a7ef4d3563421a2afa4",
+    "localized_sha256": "5f57abcdc4e87c237ffcede7be62e53bd5cf652b5e8b5d23d7dfdbbb7a4ba6e0",
+    "id": "dev.0ruka.charge",
+    "version": "0.1.0-zh1"
+  },
+  "b24795a3a2ce4bab4c88be2c00c8c171985ad5f1bb071ce73de83bce7b8ce82a": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.pulse-0.1.23-zh1.json",
+    "original_sha256": "2d22a7ce9a864c1c90e744fa86f9df485510409636e9e3a0db7d0a2928e8c4bd",
+    "localized_sha256": "71dc0960617a9ef60219c6b70fe82c793afdce7d1d70fd60bc88eb4afd1e8b8a",
+    "id": "io.github.strezzy.pulse",
+    "version": "0.1.23-zh1"
+  },
+  "d6ef2fe22e1089dd5ffae3d771eb8b558f13460983960fc37d14bace4c9383c2": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.flurry-0.1.0-zh1.json",
+    "original_sha256": "2deee01b6223d6f602e5cbe2e9e4ad6801465ec03b9e32ad743f125a59023b98",
+    "localized_sha256": "3ddba3c403ba5daf2765dd54916f4042105ef107228c74e23a36fed5de049525",
+    "id": "dev.0ruka.flurry",
+    "version": "0.1.0-zh1"
+  },
+  "00cb219a8f9893cd2e9f75d23b592e48ba4a199945c780a6ff97811e9dcc3a2e": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.chroma-0.1.3-zh1.json",
+    "original_sha256": "b9e7fa5a95131d0e102063576adb08434641e9bb1c71c59f04da113aa918c919",
+    "localized_sha256": "fceb3880faa7c5f7687576ca1335a32fe57e07218b1f4dc9cfce78b648ced3d5",
+    "id": "dev.0ruka.chroma",
+    "version": "0.1.3-zh1"
+  },
+  "424352b0ee1aa72c7d61320ac98224adfb5600fae8ee3c143a113a63c2d59ccd": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.nopaste-1.1.0.json",
+    "original_sha256": "e214e8b8bad6f647d5ccf84c1058a4d41f8cef26f4c3ca208aa09a5dacc304d2",
+    "localized_sha256": "b6885285488a3d6bbda41cebbc55b9050ed12107a27e2ed2287079ff16b5e7d8",
+    "id": "com.ajie.nopaste",
+    "version": "1.1.0"
+  },
+  "1fd3bac9b9aa9a67db7a5bf6a73fbd1a77dc7257448e85732028e8210829fe56": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/screen-cat-1.5.0-zh1.json",
+    "original_sha256": "fbcbd8520e194e4d85d7ed08557f1bfe0c0f71dd7e024ed5df44be5f4d81f644",
+    "localized_sha256": "69a76ef2c91196c0df3199bd920ce081c50d70d8e96ec5e759af3a1174221f17",
+    "id": "screen-cat",
+    "version": "1.5.0-zh1"
+  },
+  "704fcbda46a651b095bf5c79d22520709fe6034e6059db9673f4c1e970af549a": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.0ruka.goose-0.1.2-zh1.json",
+    "original_sha256": "010c535ce3e054bcd4a93780da407c7fd8185c1e0732e52a6ff6f2faa5947fa3",
+    "localized_sha256": "f61c313409db72bd51afc65b3a7d88d03403d6a18c09974a4e2a7833b7b31ecd",
+    "id": "dev.0ruka.goose",
+    "version": "0.1.2-zh1"
+  },
+  "ce607710799f8fe1d38326a40da9ccf2225b168e2c918426f03cfc277fdafd3e": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.live2dpet-0.5.2-zh1.json",
+    "original_sha256": "fc9f4f0525d3e2f019a050c46a1495332a78435bbef16b7e31670a3d7430ea99",
+    "localized_sha256": "206360cede1a204cc56ce8ab0e902fd4ea38dc5ddd9fea054611e14ea647c98f",
+    "id": "com.ting.live2dpet",
+    "version": "0.5.2-zh1"
+  },
+  "75443c2090a2fd5edd9b763a1f9af4d9df64eb3a3a7b687cdf9478bbc5f63155": {
+    "original_url": "https://repo.ya-ebal.mom/jinsb/packages/local.animspeed-0.1.json",
+    "original_sha256": "5e378d77b8b5921c57c67df5823add896797d3282a7dceb6dee6f99b4ad87f15",
+    "localized_sha256": "90d08f8b296b5f1f5cbf125fe03aa5f6ef84eb469d57ccd59831c913537aee2d",
+    "id": "local.animspeed",
+    "version": "0.1"
+  },
+  "f6f2d726ff588f2d1f3b90812ca18c6bbd7f6e0176ddee7060ca166c82dd5428": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ting.appdata-zh-1.2.7-zh1.json",
+    "original_sha256": "53440188ee690d52cef87b41298e14bc8d8642acddedd3f9af7ba38a2fc02892",
+    "localized_sha256": "7bc53fb261005db23c0257d7592692b84f38e79f931eea58db0f23c91f5eabba",
+    "id": "com.ting.appdata-zh",
+    "version": "1.2.7-zh1"
+  },
+  "bd3c536a9fbe6c388afcf75db8dfaac7ea313b96905dd62aa24427ee957ad959": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.8dcool.blurtune-0.1.32-zh1.json",
+    "original_sha256": "64dfc1c9f0fc19c53255cda0eef7e8bd668ed0ae8679326f46f5591564766754",
+    "localized_sha256": "564d1fc5c89461f140251d550d49c2191d3256360b0e828d22ec50caf65ecb95",
+    "id": "com.8dcool.blurtune",
+    "version": "0.1.32-zh1"
+  },
+  "6a53c1c0df200a24d7baa76dcf18649824b027affc01beaefdb2bdfa77febf5e": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.clippa-1.0.0.json",
+    "original_sha256": "b9e38063362a146546e896f3993533f5e5f4d42729fafb68bc638692bed5ce84",
+    "localized_sha256": "03e60eba5f77f80b37a67b1bb9accfb5e21e1e5167033320118a1cc26ee65688",
+    "id": "com.abs571.clippa",
+    "version": "1.0.0"
+  },
+  "ba749b69a1d48803d61b24b28d186d7403ef33201dde1160805f690c7473e3da": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/br.tweak.nobetabanner-1.5-zh1.json",
+    "original_sha256": "05ea73a4c911d4e7dbffaa77ddaeafc3c25914d4194df4a1fd96b58612e82f00",
+    "localized_sha256": "cbe1e357aed0b2100caf7a881fad9005179ff2775a9dadee9b69348f6b31ed90",
+    "id": "br.tweak.nobetabanner",
+    "version": "1.5-zh1"
+  },
+  "8f764310556074233c55ac46fc1dcbc1c7280f233cf884ab68f134ea49827213": {
+    "original_url": "https://repo.ya-ebal.mom/jinsb/packages/local.classichomebar-0.1.json",
+    "original_sha256": "17b34614e3f2fb61f5443a2f5e4f1c899598ce3309eb9840b8c0739048f3f7d6",
+    "localized_sha256": "9c8ada6858e41fa7b0ce0cf6b7e1fee2e6c99ee4a826d5e9833b73e5e3593a31",
+    "id": "local.classichomebar",
+    "version": "0.1"
+  },
+  "679f139768314ff71cdc558022e4a3ea9bd8d1fb7f9616be9b7a9084e12e477f": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.bannerflux-0.1.11.json",
+    "original_sha256": "ef6aa57325148279de937457773d399e91877c2362327675283e10636d84b335",
+    "localized_sha256": "eb6736c2ec1648d5ebb28cd754a469bd1cd8104d88ad92049a38841bb87d7cd0",
+    "id": "io.github.strezzy.bannerflux",
+    "version": "0.1.11"
+  },
+  "491f9d953668d00a431b89bccf8baadbda9c9220bcf91a9d2fab809459a87728": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.nojump-1.0.1.json",
+    "original_sha256": "d832a5ac1eb61f99b93ac6aaee650d56bcb0612e8e991a850c27e6e9a3b04a89",
+    "localized_sha256": "c71e67ffbda0904f0fae284ff79ab91ca5d818a0565b422e03ffa857b33d6625",
+    "id": "com.ajie.nojump",
+    "version": "1.0.1"
+  },
+  "eaf99f3f770fe6fe5be0ded7623f8362e4beb5569e933c19e61fb6e21c96a90b": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.escanu-noad-1.0.json",
+    "original_sha256": "c42279d32b4ca275763fe608ef7028ade815e1c76242ff34f123291bfd16e9de",
+    "localized_sha256": "7142d951f32c9914d13dd25226ffdd7d7924e10fca74336177f62aeb5d65fca0",
+    "id": "com.mingzi.jinsb.escanu-noad",
+    "version": "1.0"
+  },
+  "b839ad4926821d90598830465e03502fd1b473e89d30dcdc1aa21e95ab3d6deb": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.edgeglow-1.1.json",
+    "original_sha256": "898d0211cb87a03b4f3d09db601c4be945cac497c7e5176bb0c74a372d2c5db3",
+    "localized_sha256": "c19feab6659ed6f7e2a75284d02f2d2f06a0e05837427c27282433df67384f7e",
+    "id": "com.jxyytf.edgeglow",
+    "version": "1.1"
+  },
+  "e0641ba09b919a60121b000686437ed16cea019c780d483f2323a8de6169c0b0": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.adnan120hz.controlcenterv2-2.0.17-zh1.json",
+    "original_sha256": "d5378eb4bfaca64deb6065176e0fe6d01600d08ed9fef4adec96b20048fda0bc",
+    "localized_sha256": "a77050116b46b0bf2a558eb30a19af0aa1fb24dd8a6a3ddbd8c050d74fa4d8b5",
+    "id": "com.adnan120hz.controlcenterv2",
+    "version": "2.0.17-zh1"
+  },
+  "a8f37b0f0353a93371016ceef67f006ecd81954597e55a8c454131d10d4ddccf": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.lagoon-1.1.json",
+    "original_sha256": "2678895c71ada413769a5247d39faab35d2e9171e423f2090e85ef562c998f65",
+    "localized_sha256": "0b7cb3e175948838c05eb406d250cf908043251099d65973f13bc1fa589212e4",
+    "id": "com.jxyytf.lagoon",
+    "version": "1.1"
+  },
+  "270a6d0140042a27edeaa563aa73171149369de217ed4636dad16066ef8e5d79": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.foldergrid-1.0.json",
+    "original_sha256": "89e6a212671c89655b9920e29273ef28d7c78bdbe3993cc0cc834bd593618aa2",
+    "localized_sha256": "b6e946e051fe696901fa0fbffc0b45e2d2ff75e2ba3671f9dd629cde0c0a0285",
+    "id": "com.mingzi.jinsb.foldergrid",
+    "version": "1.0"
+  },
+  "2b3f31360ff2e23e0f2ff409d33bf7dbb00af82a05f2b19dc1f5f483e48610c2": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.wb-menu-1.0.json",
+    "original_sha256": "2884149fbbd9479df71151f911b087ef0c4c570adf1dbfe920aec6e65d19c501",
+    "localized_sha256": "d6deabacc01b7f6badd41673e8271617c744ebdea41e7ca01e5669f04f2730df",
+    "id": "com.mingzi.jinsb.wb-menu",
+    "version": "1.0"
+  },
+  "2daae177ebc89c0e9000d7c7a2b8f19ad566d70a862b623fc08828e8116d795a": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.atria-home-1.0.json",
+    "original_sha256": "754a317696ce479c6ea00df98125b84bb919f1e4474a85b2c4a87db783206fb0",
+    "localized_sha256": "7ccc002908205fd175e74aed42cf12fba1fd9da1a4732da132d12f32b35b25d1",
+    "id": "com.mingzi.jinsb.atria-home",
+    "version": "1.0"
+  },
+  "b825bbcadcba7a22ff74acb1a0bf67e65240038bbd9a57c2462dd873c2a17649": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/dev.licht.noface-0.1.0-zh1.json",
+    "original_sha256": "aed9bb3210f478e880c86f16aabb12573dbdb6293f5c5c9454fc158b8aacfa76",
+    "localized_sha256": "8f9de47a3074f7ab14e70ed5df132c0a726640fba83b7a7a5d797cfeb8ceae61",
+    "id": "dev.licht.noface",
+    "version": "0.1.0-zh1"
+  },
+  "5a75e5c4d15d9cb84a53a69d4e03967775377e161dec4bf717ac06009f90212d": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.wbnetlog-1.0.json",
+    "original_sha256": "63ca239299970266117b7b04a3014f07b4807838a98196163c26b4ebfc1cea81",
+    "localized_sha256": "96ba71d0be3cd06a0704b161303d7898e9afd242767d9467de55ec9e1bdb2425",
+    "id": "com.mingzi.jinsb.wbnetlog",
+    "version": "1.0"
+  },
+  "84ca5a4b12d2c76c880568eea6e96fdb0e190377fdbef360649a8771829cb999": {
+    "original_url": "https://repo.ya-ebal.mom/jinsb/packages/me.meowfox.noglass-0.1.json",
+    "original_sha256": "279da47e655bcafac96b0cdf0375d3a4d70eb59ab5893b5ffb2e8701cc05ac7d",
+    "localized_sha256": "feef18a893d486cd1f6f814eb5c94f88cad6a7b4cb2d232e0035d8e6cb650095",
+    "id": "me.meowfox.noglass",
+    "version": "0.1"
+  },
+  "99e31f80c7200ca88f38b5bd19d48281665de539bae05c390641419d92eeae67": {
+    "original_url": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/packages/com.nightvibes33.noisland-1.0.6.json",
+    "original_sha256": "98467ae6dd4d4b69e7f3eabc82c531e2f1aadda305de66f50cfaf8d8db6b107e",
+    "localized_sha256": "25d9024675fd8d003b77dad137fc387fee2645342467792f0ac87450394d62db",
+    "id": "com.nightvibes33.noisland",
+    "version": "1.0.6"
+  },
+  "ebddbcfef81a0dff9b31145de3d49591ae8ea3b96855a99fe7b0e2d8e18aa38c": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/local.islandglow-0.2.json",
+    "original_sha256": "77a28a402de35fa6b8b70799453f06b794d228c328aedf67b96719d2d304e4a6",
+    "localized_sha256": "b47cb2dc56e18fb925304f72c5acfd10ac4c08496b6ae47d696530737c2b07d8",
+    "id": "local.islandglow",
+    "version": "0.2"
+  },
+  "1afa669681b16d9ceea1d445ecae98dfa698dde68e8d662661cf1a918dd0f532": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.pear-noad-1.0.json",
+    "original_sha256": "458b6eb3c22850a03c1c450b3074b00d0fb8c8a4f11a06228e81dc9ab2a63730",
+    "localized_sha256": "f8232820112ee7cf4d84de05c974a75c0ad48ef663514c825e7f3ee43a3c6b60",
+    "id": "com.mingzi.jinsb.pear-noad",
+    "version": "1.0"
+  },
+  "e099427811c5990fc00d2a7776e3fb51351f75e1cef3fa5618f3ea4522104d9c": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.xiemu.homebar-1.1.8.json",
+    "original_sha256": "3658f80c9def318a027315fa9986cbf7bc51c34c2b8cdb1c445db8b25af09fad",
+    "localized_sha256": "eb146986305c81fea5c25538b0a8ee41b0e65590f1b50fe84664b45884ac442d",
+    "id": "com.xiemu.homebar",
+    "version": "1.1.8"
+  },
+  "e243bae217bbb029a8a28a1188b66539573ee330c4c5014a8fa5b651fc5fb1a2": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.ajie.islandexit-1.0.8.json",
+    "original_sha256": "883664f06b2f2ad2c43f25303c16e1c35f8df61eab789dfaee5cbf388ec25aac",
+    "localized_sha256": "5ac6e9617c831f305b462296dc09fd7fdf445f2d8a4ccc702637d5d854e89a07",
+    "id": "com.ajie.islandexit",
+    "version": "1.0.8"
+  },
+  "5e118cb403123f374a8e4eec197a0245f3d9b10a160f217c3fb2b5ce393b9497": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.mattisklein.appinfo-0.2.1-zh1.json",
+    "original_sha256": "792e4581402b6524c57a69d0c470497ca8bd447da98f427375e1b2b5df762a56",
+    "localized_sha256": "fa2a4743a1fdf8d31d5ef7966808903a4d29b2f9212ae3be592ba83f14c8500c",
+    "id": "io.github.mattisklein.appinfo",
+    "version": "0.2.1-zh1"
+  },
+  "98b1f7f4bbfac334e4d475bf827ec5d11eb34bfd7b7138819bf1eb740337f3cd": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.powerappzh-1.0.json",
+    "original_sha256": "2d20cb94c8ec8d920ea17fd529278b65a4fdfb960293aabf04c3e52427a97180",
+    "localized_sha256": "43e69d1a3eccc40bd41c90b5be4815f7a258ae5913ceffd132824072ad9a2171",
+    "id": "com.mingzi.jinsb.powerappzh",
+    "version": "1.0"
+  },
+  "3433fbc535009a05c27ea7c70fa47f1852cdccab27b714cb2d96fd97da92f03d": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/reynard-default-1.1.4.json",
+    "original_sha256": "b1a884d71cdf96601ee9130460b99108917951c034f02822264b527e9e6150d7",
+    "localized_sha256": "b2893ffcc97d612f6929dfe17f47a2bc337912dac3b97af9df4f85513c7e440a",
+    "id": "reynard-default",
+    "version": "1.1.4"
+  },
+  "b5009bbe7725ce7c2e735f23fd6e3fe882794dc9b1b61b333e64f6ad78a10c04": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.notify-autoallow-1.0.json",
+    "original_sha256": "d75030425a1109095f2ae8e3eab2e4c543397bfa84cbb32dcd4bede0df41b91b",
+    "localized_sha256": "b4aec4690e9aa04d262dd172838999d6d520ad9e237cd598c45732837e69ea0d",
+    "id": "com.mingzi.jinsb.notify-autoallow",
+    "version": "1.0"
+  },
+  "f032c03c169b9881a1a4325942792afa0b29f00b7b55c10b4211e2d13d73397a": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/io.github.strezzy.voltcapsule-0.1.13-zh1.json",
+    "original_sha256": "1fb0d6f66a5b53c6170c64b03578311602496b42c7f96e59b35018edae5c5c03",
+    "localized_sha256": "3a4fc97e4bd1ba54b7f26250a3f27c38c806f56c07ef4d6ac96e79b305b4365f",
+    "id": "io.github.strezzy.voltcapsule",
+    "version": "0.1.13-zh1"
+  },
+  "f2aed6363f26581e698ce63a4cbe41008f3fca8f437e40ef9d9f0c0dcbeb18c8": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.weifeng-noad-1.0.json",
+    "original_sha256": "dc91005355e631de6e07d845cbd3754b205eca6ba802c8278d322834bba50f53",
+    "localized_sha256": "d0f42a789e7cee0ed5675dacc0e81a144334ceb67c02c2795719b051470f5c89",
+    "id": "com.mingzi.jinsb.weifeng-noad",
+    "version": "1.0"
+  },
+  "a3775059d1dd11cd71a21a4beee79a5cc7dea6a85ec7f29289b5b48f92cd42aa": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.mingzi.jinsb.xxt-longpress-1.0.json",
+    "original_sha256": "b021dbedda347c16ec4bb7529494c7e5d0889b9a3bfd16aa11d35d5b492e59e7",
+    "localized_sha256": "5d54d7a1b8ed25ac9dfa2fc8edeb7499411e33d7b77447c6b9570ce5c3ab1037",
+    "id": "com.mingzi.jinsb.xxt-longpress",
+    "version": "1.0"
+  },
+  "089dcc7a6f6fddfdbe1c64e9c547440653f4d5fc70fb308496b2ebe98f484ba7": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.zeppelin-1.2.json",
+    "original_sha256": "f1ae17b89afe984adf91cabb86e051a05be08881385135fbb7707cb646acb08b",
+    "localized_sha256": "2bbea6ade3979ebb0f08d96c3700713b4937a767f155bc35cceb1942a53ceb8e",
+    "id": "com.jxyytf.zeppelin",
+    "version": "1.2"
+  },
+  "5b250ba16f625179118eedbfb54382094629b2fbbb09108386960b0fccc9ce7a": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.iconisland-2.0.2.json",
+    "original_sha256": "371d5f11c9900b3cda09a7da70dbc48d461d352c219b20f0c87e483f8288441c",
+    "localized_sha256": "f417c3451676efd0091b6a4a83e2926575289d6fe6c1671643e4f927624ce796",
+    "id": "com.abs571.iconisland",
+    "version": "2.0.2"
+  },
+  "9f5e2e2329e8a3bd59697a8a1967a1f9d95d8c549a59be4c39521162ffa7f809": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.abs571.fanhuadate-2.0.1.json",
+    "original_sha256": "c4759e4d0dc4ea0b0141888416065501ceadf17e5f3a5d3dfd0434a958f278e2",
+    "localized_sha256": "e1b5b86eff4d4007aa4a00bc1ef574309d349cb8d644d9880508bc62c7d64e7b",
+    "id": "com.abs571.fanhuadate",
+    "version": "2.0.1"
+  },
+  "8defac6b23cb49e27778c1a64f34d68008f905af625ee9ea1de3e3b54ff899b3": {
+    "original_url": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/packages/com.nightvibes33.appdata-1.2.8.json",
+    "original_sha256": "e747b1c662d45a6a04db5d3c00fa1a6c8234d097b226bab2a2fe7f784ea3e25e",
+    "localized_sha256": "4ff1f0059bbdf1196174d694e5ca082b4388224a22c0187141144c5e297775b4",
+    "id": "com.nightvibes33.appdata",
+    "version": "1.2.8"
+  },
+  "cc253a21b6a3983e9aa39bfb648fc6cbeb107692ea422e6f1a93ab96c2e29842": {
+    "original_url": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/packages/com.nightvibes33.cranelite-1.0.14.json",
+    "original_sha256": "c6397449a5b5b09502f7faca69e36e5eb13d89afb2d33fe3ad3ed6562c60901a",
+    "localized_sha256": "004c6b9f6d12562a8fb4ff125d7540983bfe405cf5a3ffa3c695294870292c08",
+    "id": "com.nightvibes33.cranelite",
+    "version": "1.0.14"
+  },
+  "daa6a769bae0352db74a1d398daa99f39a1cd351caaecaf28f0eb7fc16e32ae5": {
+    "original_url": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/packages/com.alaaya.craneliteplus-1.1.2.json",
+    "original_sha256": "d4cb8aef9153e3bf7b66b96ad6649d56fe6447a06eb25f7200d31c49729772c0",
+    "localized_sha256": "50324f4eecf678681792fca352f40cb813a0c7e35528c41a83333a91fde6fe18",
+    "id": "com.alaaya.craneliteplus",
+    "version": "1.1.2"
+  },
+  "c5abea008b653076178953ea9f64a3a1eded15f1a0bdf94f33d8fef7850de5df": {
+    "original_url": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/packages/com.afnas.badgehider-2.1.json",
+    "original_sha256": "554635da51e160fe85c18264a2681385e0ef3f89bbb2edf45b78c909c6c9c78c",
+    "localized_sha256": "47f894b4481261405346300fb4d6f3a6a11dacdb4a9fbf70d2d52a12970cc26e",
+    "id": "com.afnas.badgehider",
+    "version": "2.1"
+  },
+  "dae3f059db745390e6cadcb98471a46aa3b4438d145a1f9576500ba762b18578": {
+    "original_url": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/packages/com.cla33ic.camerabutton-1.1.json",
+    "original_sha256": "ec44331dcfcff2c7186126e50abfed32a8245941f5158596a8eaf6952675bf70",
+    "localized_sha256": "b8eb5204de6b23a261fc0e688c0cfc31ce70ec6317f3e294a6dc3ae6f5c35cc7",
+    "id": "com.cla33ic.camerabutton",
+    "version": "1.1"
+  },
+  "f0e4ca798b5d19e93501aad0eb86ae375e54c677a0b47ffddac3358aa3faf446": {
+    "original_url": "https://github.com/JayyBG/jinsb-cooltweaks/releases/download/packages/com.jxyytf.barmoji-1.0.json",
+    "original_sha256": "0bf898f0b998a916e3f433375e9e729a7fa2fa2d3fed66f592096aa3f67e8314",
+    "localized_sha256": "560ac2123ed42719884c0a31b2d64bde662104082050dd6d64c76c290693c520",
+    "id": "com.jxyytf.barmoji",
+    "version": "1.0"
+  },
+  "30a66e82dfce8043560f372cef87ddb765fa5f61a89a906e8cc6b7b8edee6ef0": {
+    "original_url": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/packages/io.github.elixss.smoothenabler-1.0.json",
+    "original_sha256": "a74555efa9400d5398a1b8f36fe101def2119504fc76ec25245bcba88b78cabc",
+    "localized_sha256": "a7599b804e33364c23f8e9a784ebdbaab59e76ab6b8b87755949e79b1a98c16e",
+    "id": "io.github.elixss.smoothenabler",
+    "version": "1.0"
+  },
+  "1732c5a7008d52077bed3f7a357598be1f4fea340b7044d98672ab6e225f6861": {
+    "original_url": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/packages/com.alaaya.switcherstyle-1.3.json",
+    "original_sha256": "6646c84995c06c95ffe7d4c79db53c9c0fd4e340632f6d2d8f87b9610e806b16",
+    "localized_sha256": "ab0af5750aacc3cb4f14f2d5b9d7e188133418d2eaeaa506ee32b2e48ffc5b06",
+    "id": "com.alaaya.switcherstyle",
+    "version": "1.3"
+  },
+  "1a92f2a9b8bddbc615d5bcd014b3fd4ebf0df3a4efdc44dbafc5de2f6825e5fa": {
+    "original_url": "https://nezumi0627.github.io/nezu-tweaks/packages/dev.nezumi.ccbuttonstyle-0.1.1.json",
+    "original_sha256": "8f246a88dbb8f43735435f593749cdde6a33fb4b65da1f815ee1202b5309f9de",
+    "localized_sha256": "47f1b9808a880bc3fe7df8e6108578631d8db38693663a4e105c0777e1037176",
+    "id": "dev.nezumi.ccbuttonstyle",
+    "version": "0.1.1"
+  },
+  "6143906040b087def30b42ae3fe9cccf3de9fbfa9f63a41e355b5f3703aaa091": {
+    "original_url": "https://nezumi0627.github.io/nezu-tweaks/packages/dev.nezumi.controlcanvas-0.1.7.json",
+    "original_sha256": "bf77fc0fcc2da2bd115803971c83712d30c6a46a2046ac5f510828751bf8f590",
+    "localized_sha256": "603f34f9a7f62a9c267eb52a4c2a31c79fb2230ec88180c430f5062d6b92f750",
+    "id": "dev.nezumi.controlcanvas",
+    "version": "0.1.7"
+  },
+  "954b233425e87ed5bf3d54599419b3282f6f7818d5ffe83cfd0495f9929f49b3": {
+    "original_url": "https://nezumi0627.github.io/nezu-tweaks/packages/dev.nezumi.musichud-0.1.18.json",
+    "original_sha256": "8160bfafac2d62e7f51bd2b0fdc483081c7b16c6054ac3b659062247b378d6ed",
+    "localized_sha256": "1160194f85874c2d4e0e707188b17b03dea88f419a72c47c845a6dc934d8ec20",
+    "id": "dev.nezumi.musichud",
+    "version": "0.1.18"
+  },
+  "b28b9df695b5471efa54345de57cea77c47b1e91d11a0aef49b10d2385236f94": {
+    "original_url": "https://nezumi0627.github.io/nezu-tweaks/packages/dev.nezumi.podshud-0.1.24.json",
+    "original_sha256": "1422eec0206c12ee17de0a8acf4c4cb866f28f80303fbf74e2d0ee5b53a6a702",
+    "localized_sha256": "a882e93233f07e8cf918d2b4ea258c1676b48136fb7a2ffac4e1c11e255cc59d",
     "id": "dev.nezumi.podshud",
-    "version": "0.1.15"
+    "version": "0.1.24"
+  },
+  "f797f844f1e95a4175351927d0e76ace391b5c7b1a8e8c1aa5c34b2c576af120": {
+    "original_url": "https://nezumi0627.github.io/nezu-tweaks/packages/dev.nezumi.roundicons-0.1.2.json",
+    "original_sha256": "3d025d5fdd1734be89bbb58279977d3ba37b600960cd0430b4ac00e490675b91",
+    "localized_sha256": "57b02e7fbc0d2c62ba74bb9a925bed43bddbcce0ddd5cc09d55dec852d0be4e8",
+    "id": "dev.nezumi.roundicons",
+    "version": "0.1.2"
   }
 }

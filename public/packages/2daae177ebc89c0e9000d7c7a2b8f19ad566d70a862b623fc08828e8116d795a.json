@@ -1,0 +1,47 @@
+{
+  "id": "com.mingzi.jinsb.atria-home",
+  "name": "Atria home screen streamlined – Der Atria-Hochbildschirm ist ordnungsgemäß sortiert.",
+  "version": "1.0",
+  "author": "mingzi88066",
+  "description": "Atria Home tweak für System auf iOS 27.",
+  "section": "System",
+  "prefs": [
+    {
+      "key": "hidePageDots",
+      "title": "Die Seite verbergen.",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "hideLabels",
+      "title": "Verbergen Sie die Symbole des Hauptbildschirms",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "hideFolderBG",
+      "title": "Verbergen Sie die Symbole des Orders.",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "iconScale",
+      "title": "Teilen Sie die Symbolverhältnisse (1.0 = Vollzustand)",
+      "kind": "text",
+      "default": "1.0"
+    },
+    {
+      "key": "hideDockBG",
+      "title": "Dock Background verstecken (mit DockFade gegenseitig ausgeschlossen)",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "hideBadges",
+      "title": "Verborgenen Zeichen (mit NoBadges gegenseitig ausgeschlossen)",
+      "kind": "switch",
+      "default": false
+    }
+  ],
+  "script": "// Atria 主屏幕精简 —— 移植自 Atria-iOS17-CN 的核心视图 hook\nfunction flag(k) { return pref(k) === true || pref(k) === 1 || pref(k) === \"1\"; }\n\nhook(\"SBIconListPageControl\", \"setHidden:\", function (self, orig, hidden) {\n  return orig(flag(\"hidePageDots\") ? true : hidden);\n});\nhook(\"SBIconView\", \"setAllowsLabelArea:\", function (self, orig, allows) {\n  return orig(flag(\"hideLabels\") ? false : allows);\n});\nhook(\"SBIconView\", \"iconContentScale\", function (self, orig) {\n  var s = Number(pref(\"iconScale\") || 1);\n  if (isFinite(s) && s > 0.3 && s <= 2) return s;\n  return orig();\n});\nhook(\"SBFolderIconImageView\", \"setBackgroundView:\", function (self, orig, view) {\n  if (flag(\"hideFolderBG\")) {\n    var UIView = cls(\"UIView\");\n    if (UIView) return orig(UIView.call(\"alloc\").call(\"init\"));\n  }\n  return orig(view);\n});\nhook(\"SBDockView\", \"setBackgroundAlpha:\", function (self, orig, alpha) {\n  return orig(flag(\"hideDockBG\") ? 0 : alpha);\n});\nhook(\"SBIconBadgeView\", \"setAlpha:\", function (self, orig, alpha) {\n  return orig(flag(\"hideBadges\") ? 0 : alpha);\n});\nlog(\"AtriaHomeLite installed\");\n"
+}
